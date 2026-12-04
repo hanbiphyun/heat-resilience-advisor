@@ -1,0 +1,9 @@
+﻿city,domain,n,complaints,status,n_listings,n_weather_weeks,n_parameters,warnings,seconds
+Paris,cooling_equipment,96744,18870,ok,29797,90,29,,4.01
+Paris,ventilation_shading,96764,10536,ok,29802,90,29,,2.82
+Paris,information_consistency,96756,1769,ok,29800,90,29,,2.29
+Paris,host_heat_response,96772,2148,ok,29801,90,29,,2.33
+Porto,cooling_equipment,37537,6216,ok,8834,90,29,,0.64
+Porto,ventilation_shading,37546,4647,ok,8835,90,29,,0.69
+Porto,information_consistency,37534,393,ok,8834,90,29,,1.44
+Porto,host_heat_response,37545,545,ok,8835,90,29,,0.85

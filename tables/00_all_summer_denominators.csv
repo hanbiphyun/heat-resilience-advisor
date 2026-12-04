@@ -1,0 +1,546 @@
+﻿city,heat_load_type,year_month,ac_status,rating_band,all_summer_reviews
+Paris,day_and_night,2026-06,미기록,4.5–<4.8,4112
+Paris,day_and_night,2026-06,미기록,4.8–5.0,6663
+Paris,day_and_night,2026-06,미기록,<4.5,1151
+Paris,day_and_night,2026-06,있음,4.5–<4.8,1425
+Paris,day_and_night,2026-06,있음,4.8–5.0,2677
+Paris,day_and_night,2026-06,있음,<4.5,290
+Paris,day_and_night,2026-06,정보 부족,4.5–<4.8,1
+Paris,day_and_night,2026-07,미기록,4.5–<4.8,6083
+Paris,day_and_night,2026-07,미기록,4.8–5.0,9572
+Paris,day_and_night,2026-07,미기록,<4.5,1718
+Paris,day_and_night,2026-07,있음,4.5–<4.8,2521
+Paris,day_and_night,2026-07,있음,4.8–5.0,4268
+Paris,day_and_night,2026-07,있음,<4.5,606
+Paris,day_and_night,2026-07,정보 부족,4.5–<4.8,1
+Paris,day_and_night,2026-08,미기록,4.5–<4.8,3059
+Paris,day_and_night,2026-08,미기록,4.8–5.0,4195
+Paris,day_and_night,2026-08,미기록,<4.5,926
+Paris,day_and_night,2026-08,있음,4.5–<4.8,1746
+Paris,day_and_night,2026-08,있음,4.8–5.0,2726
+Paris,day_and_night,2026-08,있음,<4.5,397
+Paris,day_and_night,2026-08,정보 부족,4.5–<4.8,1
+Paris,day_only,2022-06,미기록,4.5–<4.8,400
+Paris,day_only,2022-06,미기록,4.8–5.0,558
+Paris,day_only,2022-06,미기록,<4.5,75
+Paris,day_only,2022-06,있음,4.5–<4.8,170
+Paris,day_only,2022-06,있음,4.8–5.0,196
+Paris,day_only,2022-06,있음,<4.5,28
+Paris,day_only,2022-07,미기록,4.5–<4.8,2813
+Paris,day_only,2022-07,미기록,4.8–5.0,4182
+Paris,day_only,2022-07,미기록,<4.5,563
+Paris,day_only,2022-07,있음,4.5–<4.8,1025
+Paris,day_only,2022-07,있음,4.8–5.0,1376
+Paris,day_only,2022-07,있음,<4.5,195
+Paris,day_only,2022-07,정보 부족,4.5–<4.8,1
+Paris,day_only,2022-08,미기록,4.5–<4.8,1184
+Paris,day_only,2022-08,미기록,4.8–5.0,1670
+Paris,day_only,2022-08,미기록,<4.5,215
+Paris,day_only,2022-08,있음,4.5–<4.8,524
+Paris,day_only,2022-08,있음,4.8–5.0,660
+Paris,day_only,2022-08,있음,<4.5,108
+Paris,day_only,2023-08,미기록,4.5–<4.8,949
+Paris,day_only,2023-08,미기록,4.8–5.0,1358
+Paris,day_only,2023-08,미기록,<4.5,176
+Paris,day_only,2023-08,있음,4.5–<4.8,442
+Paris,day_only,2023-08,있음,4.8–5.0,567
+Paris,day_only,2023-08,있음,<4.5,106
+Paris,day_only,2023-09,미기록,4.5–<4.8,2143
+Paris,day_only,2023-09,미기록,4.8–5.0,3469
+Paris,day_only,2023-09,미기록,<4.5,358
+Paris,day_only,2023-09,있음,4.5–<4.8,715
+Paris,day_only,2023-09,있음,4.8–5.0,1007
+Paris,day_only,2023-09,있음,<4.5,97
+Paris,day_only,2023-09,정보 부족,4.8–5.0,3
+Paris,day_only,2024-08,미기록,4.5–<4.8,3375
+Paris,day_only,2024-08,미기록,4.8–5.0,6186
+Paris,day_only,2024-08,미기록,<4.5,592
+Paris,day_only,2024-08,있음,4.5–<4.8,1038
+Paris,day_only,2024-08,있음,4.8–5.0,1906
+Paris,day_only,2024-08,있음,<4.5,172
+Paris,day_only,2024-08,정보 부족,4.5–<4.8,2
+Paris,day_only,2024-08,정보 부족,4.8–5.0,1
+Paris,day_only,2024-08,정보 부족,<4.5,1
+Paris,day_only,2025-06,미기록,4.5–<4.8,5111
+Paris,day_only,2025-06,미기록,4.8–5.0,8728
+Paris,day_only,2025-06,미기록,<4.5,1062
+Paris,day_only,2025-06,있음,4.5–<4.8,1442
+Paris,day_only,2025-06,있음,4.8–5.0,2529
+Paris,day_only,2025-06,있음,<4.5,264
+Paris,day_only,2025-06,정보 부족,4.8–5.0,1
+Paris,day_only,2025-06,정보 부족,<4.5,1
+Paris,day_only,2025-07,미기록,4.5–<4.8,3106
+Paris,day_only,2025-07,미기록,4.8–5.0,4881
+Paris,day_only,2025-07,미기록,<4.5,666
+Paris,day_only,2025-07,있음,4.5–<4.8,1034
+Paris,day_only,2025-07,있음,4.8–5.0,1812
+Paris,day_only,2025-07,있음,<4.5,174
+Paris,day_only,2025-08,미기록,4.5–<4.8,2896
+Paris,day_only,2025-08,미기록,4.8–5.0,4077
+Paris,day_only,2025-08,미기록,<4.5,650
+Paris,day_only,2025-08,있음,4.5–<4.8,1289
+Paris,day_only,2025-08,있음,4.8–5.0,1881
+Paris,day_only,2025-08,있음,<4.5,262
+Paris,day_only,2026-06,미기록,4.5–<4.8,4211
+Paris,day_only,2026-06,미기록,4.8–5.0,7044
+Paris,day_only,2026-06,미기록,<4.5,1102
+Paris,day_only,2026-06,있음,4.5–<4.8,1379
+Paris,day_only,2026-06,있음,4.8–5.0,2430
+Paris,day_only,2026-06,있음,<4.5,314
+Paris,day_only,2026-06,정보 부족,4.5–<4.8,1
+Paris,day_only,2026-06,정보 부족,<4.5,1
+Paris,day_only,2026-07,미기록,4.5–<4.8,1978
+Paris,day_only,2026-07,미기록,4.8–5.0,2842
+Paris,day_only,2026-07,미기록,<4.5,508
+Paris,day_only,2026-07,있음,4.5–<4.8,679
+Paris,day_only,2026-07,있음,4.8–5.0,1334
+Paris,day_only,2026-07,있음,<4.5,167
+Paris,day_only,2026-08,미기록,4.5–<4.8,3737
+Paris,day_only,2026-08,미기록,4.8–5.0,5343
+Paris,day_only,2026-08,미기록,<4.5,1070
+Paris,day_only,2026-08,있음,4.5–<4.8,1998
+Paris,day_only,2026-08,있음,4.8–5.0,3175
+Paris,day_only,2026-08,있음,<4.5,447
+Paris,day_only,2026-08,정보 부족,4.5–<4.8,1
+Paris,neither,2022-06,미기록,4.5–<4.8,6023
+Paris,neither,2022-06,미기록,4.8–5.0,8233
+Paris,neither,2022-06,미기록,<4.5,1115
+Paris,neither,2022-06,있음,4.5–<4.8,2336
+Paris,neither,2022-06,있음,4.8–5.0,2985
+Paris,neither,2022-06,있음,<4.5,350
+Paris,neither,2022-06,정보 부족,4.8–5.0,4
+Paris,neither,2022-07,미기록,4.5–<4.8,4498
+Paris,neither,2022-07,미기록,4.8–5.0,6284
+Paris,neither,2022-07,미기록,<4.5,834
+Paris,neither,2022-07,있음,4.5–<4.8,1892
+Paris,neither,2022-07,있음,4.8–5.0,2331
+Paris,neither,2022-07,있음,<4.5,378
+Paris,neither,2022-07,정보 부족,4.5–<4.8,3
+Paris,neither,2022-07,정보 부족,4.8–5.0,1
+Paris,neither,2022-08,미기록,4.5–<4.8,4645
+Paris,neither,2022-08,미기록,4.8–5.0,6720
+Paris,neither,2022-08,미기록,<4.5,1007
+Paris,neither,2022-08,있음,4.5–<4.8,2184
+Paris,neither,2022-08,있음,4.8–5.0,2704
+Paris,neither,2022-08,있음,<4.5,479
+Paris,neither,2022-08,정보 부족,4.5–<4.8,1
+Paris,neither,2022-08,정보 부족,4.8–5.0,3
+Paris,neither,2022-09,미기록,4.5–<4.8,6218
+Paris,neither,2022-09,미기록,4.8–5.0,8569
+Paris,neither,2022-09,미기록,<4.5,1050
+Paris,neither,2022-09,있음,4.5–<4.8,2594
+Paris,neither,2022-09,있음,4.8–5.0,3149
+Paris,neither,2022-09,있음,<4.5,397
+Paris,neither,2022-09,정보 부족,4.5–<4.8,1
+Paris,neither,2022-09,정보 부족,4.8–5.0,8
+Paris,neither,2023-06,미기록,4.5–<4.8,9514
+Paris,neither,2023-06,미기록,4.8–5.0,14368
+Paris,neither,2023-06,미기록,<4.5,1627
+Paris,neither,2023-06,있음,4.5–<4.8,2942
+Paris,neither,2023-06,있음,4.8–5.0,4435
+Paris,neither,2023-06,있음,<4.5,483
+Paris,neither,2023-06,정보 부족,4.8–5.0,3
+Paris,neither,2023-07,미기록,4.5–<4.8,8652
+Paris,neither,2023-07,미기록,4.8–5.0,13861
+Paris,neither,2023-07,미기록,<4.5,1579
+Paris,neither,2023-07,있음,4.5–<4.8,2977
+Paris,neither,2023-07,있음,4.8–5.0,4327
+Paris,neither,2023-07,있음,<4.5,591
+Paris,neither,2023-07,정보 부족,4.5–<4.8,1
+Paris,neither,2023-07,정보 부족,4.8–5.0,1
+Paris,neither,2023-08,미기록,4.5–<4.8,5685
+Paris,neither,2023-08,미기록,4.8–5.0,8500
+Paris,neither,2023-08,미기록,<4.5,1073
+Paris,neither,2023-08,있음,4.5–<4.8,2513
+Paris,neither,2023-08,있음,4.8–5.0,3139
+Paris,neither,2023-08,있음,<4.5,597
+Paris,neither,2023-08,정보 부족,4.8–5.0,1
+Paris,neither,2023-08,정보 부족,<4.5,1
+Paris,neither,2023-09,미기록,4.5–<4.8,6221
+Paris,neither,2023-09,미기록,4.8–5.0,9806
+Paris,neither,2023-09,미기록,<4.5,1113
+Paris,neither,2023-09,있음,4.5–<4.8,2161
+Paris,neither,2023-09,있음,4.8–5.0,2918
+Paris,neither,2023-09,있음,<4.5,282
+Paris,neither,2023-09,정보 부족,4.8–5.0,3
+Paris,neither,2024-06,미기록,4.5–<4.8,10266
+Paris,neither,2024-06,미기록,4.8–5.0,18039
+Paris,neither,2024-06,미기록,<4.5,1665
+Paris,neither,2024-06,있음,4.5–<4.8,3088
+Paris,neither,2024-06,있음,4.8–5.0,5236
+Paris,neither,2024-06,있음,<4.5,390
+Paris,neither,2024-06,정보 부족,4.5–<4.8,2
+Paris,neither,2024-06,정보 부족,4.8–5.0,3
+Paris,neither,2024-07,미기록,4.5–<4.8,7373
+Paris,neither,2024-07,미기록,4.8–5.0,12439
+Paris,neither,2024-07,미기록,<4.5,1272
+Paris,neither,2024-07,있음,4.5–<4.8,2839
+Paris,neither,2024-07,있음,4.8–5.0,4531
+Paris,neither,2024-07,있음,<4.5,396
+Paris,neither,2024-07,정보 부족,4.5–<4.8,3
+Paris,neither,2024-07,정보 부족,<4.5,2
+Paris,neither,2024-08,미기록,4.5–<4.8,5506
+Paris,neither,2024-08,미기록,4.8–5.0,9440
+Paris,neither,2024-08,미기록,<4.5,1003
+Paris,neither,2024-08,있음,4.5–<4.8,1903
+Paris,neither,2024-08,있음,4.8–5.0,3321
+Paris,neither,2024-08,있음,<4.5,311
+Paris,neither,2024-08,정보 부족,4.5–<4.8,2
+Paris,neither,2024-08,정보 부족,4.8–5.0,2
+Paris,neither,2024-08,정보 부족,<4.5,1
+Paris,neither,2024-09,미기록,4.5–<4.8,9876
+Paris,neither,2024-09,미기록,4.8–5.0,16008
+Paris,neither,2024-09,미기록,<4.5,1700
+Paris,neither,2024-09,있음,4.5–<4.8,2925
+Paris,neither,2024-09,있음,4.8–5.0,4920
+Paris,neither,2024-09,있음,<4.5,417
+Paris,neither,2024-09,정보 부족,4.5–<4.8,5
+Paris,neither,2024-09,정보 부족,4.8–5.0,3
+Paris,neither,2025-06,미기록,4.5–<4.8,10240
+Paris,neither,2025-06,미기록,4.8–5.0,17290
+Paris,neither,2025-06,미기록,<4.5,2082
+Paris,neither,2025-06,있음,4.5–<4.8,3121
+Paris,neither,2025-06,있음,4.8–5.0,5226
+Paris,neither,2025-06,있음,<4.5,502
+Paris,neither,2025-06,정보 부족,4.5–<4.8,5
+Paris,neither,2025-06,정보 부족,<4.5,1
+Paris,neither,2025-07,미기록,4.5–<4.8,8891
+Paris,neither,2025-07,미기록,4.8–5.0,13791
+Paris,neither,2025-07,미기록,<4.5,1916
+Paris,neither,2025-07,있음,4.5–<4.8,3442
+Paris,neither,2025-07,있음,4.8–5.0,5835
+Paris,neither,2025-07,있음,<4.5,573
+Paris,neither,2025-07,정보 부족,4.5–<4.8,2
+Paris,neither,2025-07,정보 부족,4.8–5.0,3
+Paris,neither,2025-08,미기록,4.5–<4.8,6751
+Paris,neither,2025-08,미기록,4.8–5.0,9774
+Paris,neither,2025-08,미기록,<4.5,1569
+Paris,neither,2025-08,있음,4.5–<4.8,2998
+Paris,neither,2025-08,있음,4.8–5.0,4539
+Paris,neither,2025-08,있음,<4.5,550
+Paris,neither,2025-08,정보 부족,<4.5,1
+Paris,neither,2025-09,미기록,4.5–<4.8,11783
+Paris,neither,2025-09,미기록,4.8–5.0,18512
+Paris,neither,2025-09,미기록,<4.5,2727
+Paris,neither,2025-09,있음,4.5–<4.8,4034
+Paris,neither,2025-09,있음,4.8–5.0,6328
+Paris,neither,2025-09,있음,<4.5,707
+Paris,neither,2025-09,정보 부족,4.5–<4.8,1
+Paris,neither,2025-09,정보 부족,<4.5,2
+Paris,neither,2026-06,미기록,4.5–<4.8,8089
+Paris,neither,2026-06,미기록,4.8–5.0,12855
+Paris,neither,2026-06,미기록,<4.5,2067
+Paris,neither,2026-06,있음,4.5–<4.8,2560
+Paris,neither,2026-06,있음,4.8–5.0,4632
+Paris,neither,2026-06,있음,<4.5,571
+Paris,neither,2026-06,정보 부족,4.5–<4.8,1
+Paris,neither,2026-07,미기록,4.5–<4.8,5237
+Paris,neither,2026-07,미기록,4.8–5.0,7982
+Paris,neither,2026-07,미기록,<4.5,1401
+Paris,neither,2026-07,있음,4.5–<4.8,2407
+Paris,neither,2026-07,있음,4.8–5.0,3881
+Paris,neither,2026-07,있음,<4.5,569
+Paris,neither,2026-07,정보 부족,4.5–<4.8,1
+Paris,neither,2026-07,정보 부족,<4.5,1
+Paris,neither,2026-08,미기록,4.5–<4.8,3056
+Paris,neither,2026-08,미기록,4.8–5.0,4331
+Paris,neither,2026-08,미기록,<4.5,1002
+Paris,neither,2026-08,있음,4.5–<4.8,1594
+Paris,neither,2026-08,있음,4.8–5.0,2336
+Paris,neither,2026-08,있음,<4.5,351
+Paris,neither,2026-08,정보 부족,4.5–<4.8,1
+Paris,neither,2026-08,정보 부족,4.8–5.0,1
+Paris,neither,2026-09,미기록,4.5–<4.8,4807
+Paris,neither,2026-09,미기록,4.8–5.0,8240
+Paris,neither,2026-09,미기록,<4.5,1536
+Paris,neither,2026-09,있음,4.5–<4.8,1982
+Paris,neither,2026-09,있음,4.8–5.0,3513
+Paris,neither,2026-09,있음,<4.5,374
+Paris,neither,2026-09,정보 부족,4.5–<4.8,1
+Paris,night_only,2026-07,미기록,4.5–<4.8,373
+Paris,night_only,2026-07,미기록,4.8–5.0,522
+Paris,night_only,2026-07,미기록,<4.5,93
+Paris,night_only,2026-07,있음,4.5–<4.8,176
+Paris,night_only,2026-07,있음,4.8–5.0,245
+Paris,night_only,2026-07,있음,<4.5,31
+Paris,night_only,2026-08,미기록,4.5–<4.8,298
+Paris,night_only,2026-08,미기록,4.8–5.0,449
+Paris,night_only,2026-08,미기록,<4.5,86
+Paris,night_only,2026-08,있음,4.5–<4.8,171
+Paris,night_only,2026-08,있음,4.8–5.0,271
+Paris,night_only,2026-08,있음,<4.5,43
+Porto,day_and_night,2022-07,미기록,4.5–<4.8,696
+Porto,day_and_night,2022-07,미기록,4.8–5.0,623
+Porto,day_and_night,2022-07,미기록,<4.5,122
+Porto,day_and_night,2022-07,있음,4.5–<4.8,724
+Porto,day_and_night,2022-07,있음,4.8–5.0,1261
+Porto,day_and_night,2022-07,있음,<4.5,95
+Porto,day_and_night,2025-07,미기록,4.5–<4.8,255
+Porto,day_and_night,2025-07,미기록,4.8–5.0,206
+Porto,day_and_night,2025-07,미기록,<4.5,61
+Porto,day_and_night,2025-07,있음,4.5–<4.8,324
+Porto,day_and_night,2025-07,있음,4.8–5.0,548
+Porto,day_and_night,2025-07,있음,<4.5,56
+Porto,day_and_night,2025-07,정보 부족,<4.5,1
+Porto,day_and_night,2025-08,미기록,4.5–<4.8,844
+Porto,day_and_night,2025-08,미기록,4.8–5.0,795
+Porto,day_and_night,2025-08,미기록,<4.5,260
+Porto,day_and_night,2025-08,있음,4.5–<4.8,1165
+Porto,day_and_night,2025-08,있음,4.8–5.0,1977
+Porto,day_and_night,2025-08,있음,<4.5,160
+Porto,day_and_night,2025-08,정보 부족,<4.5,1
+Porto,day_and_night,2026-07,미기록,4.5–<4.8,650
+Porto,day_and_night,2026-07,미기록,4.8–5.0,672
+Porto,day_and_night,2026-07,미기록,<4.5,176
+Porto,day_and_night,2026-07,있음,4.5–<4.8,979
+Porto,day_and_night,2026-07,있음,4.8–5.0,1885
+Porto,day_and_night,2026-07,있음,<4.5,172
+Porto,day_and_night,2026-08,미기록,4.5–<4.8,718
+Porto,day_and_night,2026-08,미기록,4.8–5.0,778
+Porto,day_and_night,2026-08,미기록,<4.5,204
+Porto,day_and_night,2026-08,있음,4.5–<4.8,957
+Porto,day_and_night,2026-08,있음,4.8–5.0,1935
+Porto,day_and_night,2026-08,있음,<4.5,217
+Porto,day_only,2022-06,미기록,4.5–<4.8,223
+Porto,day_only,2022-06,미기록,4.8–5.0,221
+Porto,day_only,2022-06,미기록,<4.5,43
+Porto,day_only,2022-06,있음,4.5–<4.8,227
+Porto,day_only,2022-06,있음,4.8–5.0,438
+Porto,day_only,2022-06,있음,<4.5,31
+Porto,day_only,2022-07,미기록,4.5–<4.8,486
+Porto,day_only,2022-07,미기록,4.8–5.0,445
+Porto,day_only,2022-07,미기록,<4.5,87
+Porto,day_only,2022-07,있음,4.5–<4.8,528
+Porto,day_only,2022-07,있음,4.8–5.0,904
+Porto,day_only,2022-07,있음,<4.5,62
+Porto,day_only,2022-08,미기록,4.5–<4.8,386
+Porto,day_only,2022-08,미기록,4.8–5.0,347
+Porto,day_only,2022-08,미기록,<4.5,66
+Porto,day_only,2022-08,있음,4.5–<4.8,434
+Porto,day_only,2022-08,있음,4.8–5.0,740
+Porto,day_only,2022-08,있음,<4.5,56
+Porto,day_only,2022-09,미기록,4.5–<4.8,196
+Porto,day_only,2022-09,미기록,4.8–5.0,182
+Porto,day_only,2022-09,미기록,<4.5,49
+Porto,day_only,2022-09,있음,4.5–<4.8,223
+Porto,day_only,2022-09,있음,4.8–5.0,380
+Porto,day_only,2022-09,있음,<4.5,23
+Porto,day_only,2022-09,정보 부족,<4.5,1
+Porto,day_only,2023-06,미기록,4.5–<4.8,302
+Porto,day_only,2023-06,미기록,4.8–5.0,308
+Porto,day_only,2023-06,미기록,<4.5,57
+Porto,day_only,2023-06,있음,4.5–<4.8,346
+Porto,day_only,2023-06,있음,4.8–5.0,644
+Porto,day_only,2023-06,있음,<4.5,36
+Porto,day_only,2023-06,정보 부족,<4.5,1
+Porto,day_only,2023-07,미기록,4.5–<4.8,182
+Porto,day_only,2023-07,미기록,4.8–5.0,190
+Porto,day_only,2023-07,미기록,<4.5,29
+Porto,day_only,2023-07,있음,4.5–<4.8,216
+Porto,day_only,2023-07,있음,4.8–5.0,400
+Porto,day_only,2023-07,있음,<4.5,21
+Porto,day_only,2023-07,정보 부족,<4.5,2
+Porto,day_only,2023-08,미기록,4.5–<4.8,1174
+Porto,day_only,2023-08,미기록,4.8–5.0,1158
+Porto,day_only,2023-08,미기록,<4.5,259
+Porto,day_only,2023-08,있음,4.5–<4.8,1370
+Porto,day_only,2023-08,있음,4.8–5.0,2300
+Porto,day_only,2023-08,있음,<4.5,157
+Porto,day_only,2023-08,정보 부족,<4.5,2
+Porto,day_only,2024-06,미기록,4.5–<4.8,164
+Porto,day_only,2024-06,미기록,4.8–5.0,169
+Porto,day_only,2024-06,미기록,<4.5,33
+Porto,day_only,2024-06,있음,4.5–<4.8,233
+Porto,day_only,2024-06,있음,4.8–5.0,404
+Porto,day_only,2024-06,있음,<4.5,22
+Porto,day_only,2024-07,미기록,4.5–<4.8,781
+Porto,day_only,2024-07,미기록,4.8–5.0,757
+Porto,day_only,2024-07,미기록,<4.5,174
+Porto,day_only,2024-07,있음,4.5–<4.8,1040
+Porto,day_only,2024-07,있음,4.8–5.0,1701
+Porto,day_only,2024-07,있음,<4.5,104
+Porto,day_only,2024-07,정보 부족,<4.5,1
+Porto,day_only,2024-08,미기록,4.5–<4.8,763
+Porto,day_only,2024-08,미기록,4.8–5.0,659
+Porto,day_only,2024-08,미기록,<4.5,164
+Porto,day_only,2024-08,있음,4.5–<4.8,868
+Porto,day_only,2024-08,있음,4.8–5.0,1442
+Porto,day_only,2024-08,있음,<4.5,101
+Porto,day_only,2025-06,미기록,4.5–<4.8,582
+Porto,day_only,2025-06,미기록,4.8–5.0,551
+Porto,day_only,2025-06,미기록,<4.5,142
+Porto,day_only,2025-06,있음,4.5–<4.8,794
+Porto,day_only,2025-06,있음,4.8–5.0,1383
+Porto,day_only,2025-06,있음,<4.5,113
+Porto,day_only,2025-07,미기록,4.5–<4.8,1397
+Porto,day_only,2025-07,미기록,4.8–5.0,1277
+Porto,day_only,2025-07,미기록,<4.5,340
+Porto,day_only,2025-07,있음,4.5–<4.8,1924
+Porto,day_only,2025-07,있음,4.8–5.0,3341
+Porto,day_only,2025-07,있음,<4.5,308
+Porto,day_only,2025-08,미기록,4.5–<4.8,1788
+Porto,day_only,2025-08,미기록,4.8–5.0,1612
+Porto,day_only,2025-08,미기록,<4.5,481
+Porto,day_only,2025-08,있음,4.5–<4.8,2259
+Porto,day_only,2025-08,있음,4.8–5.0,3776
+Porto,day_only,2025-08,있음,<4.5,366
+Porto,day_only,2026-06,미기록,4.5–<4.8,466
+Porto,day_only,2026-06,미기록,4.8–5.0,477
+Porto,day_only,2026-06,미기록,<4.5,119
+Porto,day_only,2026-06,있음,4.5–<4.8,618
+Porto,day_only,2026-06,있음,4.8–5.0,1201
+Porto,day_only,2026-06,있음,<4.5,97
+Porto,day_only,2026-07,미기록,4.5–<4.8,313
+Porto,day_only,2026-07,미기록,4.8–5.0,316
+Porto,day_only,2026-07,미기록,<4.5,84
+Porto,day_only,2026-07,있음,4.5–<4.8,454
+Porto,day_only,2026-07,있음,4.8–5.0,938
+Porto,day_only,2026-07,있음,<4.5,79
+Porto,day_only,2026-08,미기록,4.5–<4.8,692
+Porto,day_only,2026-08,미기록,4.8–5.0,733
+Porto,day_only,2026-08,미기록,<4.5,203
+Porto,day_only,2026-08,있음,4.5–<4.8,984
+Porto,day_only,2026-08,있음,4.8–5.0,1875
+Porto,day_only,2026-08,있음,<4.5,174
+Porto,day_only,2026-09,미기록,4.5–<4.8,548
+Porto,day_only,2026-09,미기록,4.8–5.0,706
+Porto,day_only,2026-09,미기록,<4.5,118
+Porto,day_only,2026-09,있음,4.5–<4.8,777
+Porto,day_only,2026-09,있음,4.8–5.0,1787
+Porto,day_only,2026-09,있음,<4.5,107
+Porto,neither,2022-06,미기록,4.5–<4.8,2386
+Porto,neither,2022-06,미기록,4.8–5.0,2360
+Porto,neither,2022-06,미기록,<4.5,426
+Porto,neither,2022-06,있음,4.5–<4.8,2714
+Porto,neither,2022-06,있음,4.8–5.0,4461
+Porto,neither,2022-06,있음,<4.5,322
+Porto,neither,2022-07,미기록,4.5–<4.8,1783
+Porto,neither,2022-07,미기록,4.8–5.0,1722
+Porto,neither,2022-07,미기록,<4.5,343
+Porto,neither,2022-07,있음,4.5–<4.8,1931
+Porto,neither,2022-07,있음,4.8–5.0,3345
+Porto,neither,2022-07,있음,<4.5,200
+Porto,neither,2022-07,정보 부족,<4.5,1
+Porto,neither,2022-08,미기록,4.5–<4.8,2812
+Porto,neither,2022-08,미기록,4.8–5.0,2566
+Porto,neither,2022-08,미기록,<4.5,512
+Porto,neither,2022-08,있음,4.5–<4.8,3053
+Porto,neither,2022-08,있음,4.8–5.0,5109
+Porto,neither,2022-08,있음,<4.5,345
+Porto,neither,2022-08,정보 부족,<4.5,11
+Porto,neither,2022-09,미기록,4.5–<4.8,2769
+Porto,neither,2022-09,미기록,4.8–5.0,2578
+Porto,neither,2022-09,미기록,<4.5,486
+Porto,neither,2022-09,있음,4.5–<4.8,3113
+Porto,neither,2022-09,있음,4.8–5.0,5297
+Porto,neither,2022-09,있음,<4.5,348
+Porto,neither,2022-09,정보 부족,<4.5,6
+Porto,neither,2023-06,미기록,4.5–<4.8,2792
+Porto,neither,2023-06,미기록,4.8–5.0,2678
+Porto,neither,2023-06,미기록,<4.5,582
+Porto,neither,2023-06,있음,4.5–<4.8,3317
+Porto,neither,2023-06,있음,4.8–5.0,5661
+Porto,neither,2023-06,있음,<4.5,384
+Porto,neither,2023-06,정보 부족,<4.5,3
+Porto,neither,2023-07,미기록,4.5–<4.8,3091
+Porto,neither,2023-07,미기록,4.8–5.0,2842
+Porto,neither,2023-07,미기록,<4.5,537
+Porto,neither,2023-07,있음,4.5–<4.8,3514
+Porto,neither,2023-07,있음,4.8–5.0,5905
+Porto,neither,2023-07,있음,<4.5,366
+Porto,neither,2023-07,정보 부족,<4.5,7
+Porto,neither,2023-08,미기록,4.5–<4.8,2350
+Porto,neither,2023-08,미기록,4.8–5.0,2226
+Porto,neither,2023-08,미기록,<4.5,429
+Porto,neither,2023-08,있음,4.5–<4.8,2644
+Porto,neither,2023-08,있음,4.8–5.0,4586
+Porto,neither,2023-08,있음,<4.5,260
+Porto,neither,2023-08,정보 부족,<4.5,3
+Porto,neither,2023-09,미기록,4.5–<4.8,3448
+Porto,neither,2023-09,미기록,4.8–5.0,3169
+Porto,neither,2023-09,미기록,<4.5,638
+Porto,neither,2023-09,있음,4.5–<4.8,3993
+Porto,neither,2023-09,있음,4.8–5.0,6756
+Porto,neither,2023-09,있음,<4.5,381
+Porto,neither,2023-09,정보 부족,<4.5,6
+Porto,neither,2024-06,미기록,4.5–<4.8,3185
+Porto,neither,2024-06,미기록,4.8–5.0,2953
+Porto,neither,2024-06,미기록,<4.5,635
+Porto,neither,2024-06,있음,4.5–<4.8,4079
+Porto,neither,2024-06,있음,4.8–5.0,6779
+Porto,neither,2024-06,있음,<4.5,457
+Porto,neither,2024-06,정보 부족,<4.5,9
+Porto,neither,2024-07,미기록,4.5–<4.8,2679
+Porto,neither,2024-07,미기록,4.8–5.0,2340
+Porto,neither,2024-07,미기록,<4.5,535
+Porto,neither,2024-07,있음,4.5–<4.8,3345
+Porto,neither,2024-07,있음,4.8–5.0,5517
+Porto,neither,2024-07,있음,<4.5,349
+Porto,neither,2024-07,정보 부족,<4.5,4
+Porto,neither,2024-08,미기록,4.5–<4.8,3321
+Porto,neither,2024-08,미기록,4.8–5.0,3043
+Porto,neither,2024-08,미기록,<4.5,693
+Porto,neither,2024-08,있음,4.5–<4.8,4067
+Porto,neither,2024-08,있음,4.8–5.0,6475
+Porto,neither,2024-08,있음,<4.5,470
+Porto,neither,2024-08,정보 부족,<4.5,7
+Porto,neither,2024-09,미기록,4.5–<4.8,3697
+Porto,neither,2024-09,미기록,4.8–5.0,3485
+Porto,neither,2024-09,미기록,<4.5,746
+Porto,neither,2024-09,있음,4.5–<4.8,4723
+Porto,neither,2024-09,있음,4.8–5.0,7963
+Porto,neither,2024-09,있음,<4.5,491
+Porto,neither,2024-09,정보 부족,<4.5,3
+Porto,neither,2025-06,미기록,4.5–<4.8,3047
+Porto,neither,2025-06,미기록,4.8–5.0,2830
+Porto,neither,2025-06,미기록,<4.5,744
+Porto,neither,2025-06,있음,4.5–<4.8,3933
+Porto,neither,2025-06,있음,4.8–5.0,7013
+Porto,neither,2025-06,있음,<4.5,610
+Porto,neither,2025-06,정보 부족,<4.5,3
+Porto,neither,2025-07,미기록,4.5–<4.8,1935
+Porto,neither,2025-07,미기록,4.8–5.0,1834
+Porto,neither,2025-07,미기록,<4.5,476
+Porto,neither,2025-07,있음,4.5–<4.8,2623
+Porto,neither,2025-07,있음,4.8–5.0,4491
+Porto,neither,2025-07,있음,<4.5,400
+Porto,neither,2025-07,정보 부족,<4.5,2
+Porto,neither,2025-08,미기록,4.5–<4.8,1486
+Porto,neither,2025-08,미기록,4.8–5.0,1363
+Porto,neither,2025-08,미기록,<4.5,382
+Porto,neither,2025-08,있음,4.5–<4.8,2031
+Porto,neither,2025-08,있음,4.8–5.0,3449
+Porto,neither,2025-08,있음,<4.5,299
+Porto,neither,2025-08,정보 부족,<4.5,1
+Porto,neither,2025-09,미기록,4.5–<4.8,3813
+Porto,neither,2025-09,미기록,4.8–5.0,3728
+Porto,neither,2025-09,미기록,<4.5,965
+Porto,neither,2025-09,있음,4.5–<4.8,5120
+Porto,neither,2025-09,있음,4.8–5.0,9253
+Porto,neither,2025-09,있음,<4.5,761
+Porto,neither,2025-09,정보 부족,<4.5,2
+Porto,neither,2026-06,미기록,4.5–<4.8,3160
+Porto,neither,2026-06,미기록,4.8–5.0,3198
+Porto,neither,2026-06,미기록,<4.5,802
+Porto,neither,2026-06,있음,4.5–<4.8,4361
+Porto,neither,2026-06,있음,4.8–5.0,8461
+Porto,neither,2026-06,있음,<4.5,746
+Porto,neither,2026-07,미기록,4.5–<4.8,2609
+Porto,neither,2026-07,미기록,4.8–5.0,2709
+Porto,neither,2026-07,미기록,<4.5,704
+Porto,neither,2026-07,있음,4.5–<4.8,3665
+Porto,neither,2026-07,있음,4.8–5.0,7105
+Porto,neither,2026-07,있음,<4.5,639
+Porto,neither,2026-08,미기록,4.5–<4.8,2720
+Porto,neither,2026-08,미기록,4.8–5.0,2925
+Porto,neither,2026-08,미기록,<4.5,758
+Porto,neither,2026-08,있음,4.5–<4.8,3681
+Porto,neither,2026-08,있음,4.8–5.0,7246
+Porto,neither,2026-08,있음,<4.5,658
+Porto,neither,2026-08,정보 부족,4.8–5.0,1
+Porto,neither,2026-09,미기록,4.5–<4.8,821
+Porto,neither,2026-09,미기록,4.8–5.0,1002
+Porto,neither,2026-09,미기록,<4.5,212
+Porto,neither,2026-09,있음,4.5–<4.8,1154
+Porto,neither,2026-09,있음,4.8–5.0,2577
+Porto,neither,2026-09,있음,<4.5,166

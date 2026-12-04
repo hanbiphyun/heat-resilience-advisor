@@ -1,0 +1,10 @@
+{
+  "min_hot_reviews": 10,
+  "min_domain_mentions": 3,
+  "min_peer_positive": 3,
+  "price_tolerance": 0.3,
+  "max_distance_km": 2.0,
+  "max_night_share_gap": 0.25,
+  "max_temperature_gap_c": 2.0,
+  "top_peers": 5
+}
