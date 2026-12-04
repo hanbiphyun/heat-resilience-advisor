@@ -1451,7 +1451,7 @@ elif st.session_state["app_mode"] == "host":
                 '<div style="font-size:1.02rem;font-weight:700;color:#2B2B2B;margin-bottom:4px;">'
                 '우리 숙소만을 위한 여름철 개선 제안서</div>'
                 '<div style="font-size:0.88rem;color:#6E6A66;">'
-                '실제 리뷰와 우수 이웃 숙소 사례를 바탕으로 3가지 실행 방안을 전해드립니다</div>'
+                '실제 리뷰와 우수 이웃 숙소 사례를 바탕으로 실행 방안을 전해드립니다</div>'
                 '</div>',
                 unsafe_allow_html=True,
             )
