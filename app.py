@@ -798,7 +798,7 @@ if st.session_state["app_mode"] == "landing":
         '<h2 style="font-size:1.95rem; font-weight:700; color:#2B2B2B; margin-bottom:10px;">'
         '별점 4.8점인데 여름밤엔 <span style="color:#D95B72;">덥지 않을까?</span></h2>'
         '<p style="font-size:1.02rem; color:#5E5A56; max-width:650px; margin:0 auto 24px auto; line-height:1.65;">'
-        '기존 누적 별점과 여름철 쾌적 점수를 함께 살펴보고, 여행객에게는 쾌적한 숙소를, '
+        '실제 Airbnb 평점과 여름철 쾌적 점수를 함께 살펴보고, 여행객에게는 쾌적한 숙소를, '
         '호스트에게는 실질적인 대응 방안을 전해드립니다.</p></div>',
         unsafe_allow_html=True,
     )
@@ -811,7 +811,7 @@ if st.session_state["app_mode"] == "landing":
             '<h4 style="margin:8px 0 10px 0;font-size:1.22rem;">🧳 게스트로 입장하기</h4>'
             '<p style="color:#55514D; font-size:0.96rem; line-height:1.7; margin:0;">'
             '• 파리 구·포르투 프레게지아, 유형, 예산, 관심 영역을 고른 뒤 검색<br>'
-            '• 기존 누적 별점과 여름철 쾌적 점수를 나란히 비교한 상위 5곳 확인<br>'
+            '• 실제 Airbnb 평점과 여름철 쾌적 점수를 나란히 비교한 상위 5곳 확인<br>'
             '• 조건에 맞는 숙소가 없으면 인근 거리 기준 상위 5곳 안내</p></div>',
             unsafe_allow_html=True,
         )
@@ -827,7 +827,7 @@ if st.session_state["app_mode"] == "landing":
             '<h4 style="margin:8px 0 10px 0;font-size:1.22rem;">🛠️ 호스트로 입장하기</h4>'
             '<p style="color:#55514D; font-size:0.96rem; line-height:1.7; margin:0;">'
             '• 내 숙소를 고르고 검색하면 기온 상승 구간 안내 확인<br>'
-            '• 비슷한 조건의 우수 대응 이웃 숙소와 좌우 반반 비교<br>'
+            '• 내 숙소와 비슷한 조건의 우수 대응 이웃 숙소 비교<br>'
             '• 리뷰 원문을 바탕으로 한 현실적인 개선안 3가지 확인</p></div>',
             unsafe_allow_html=True,
         )
@@ -1012,7 +1012,7 @@ elif st.session_state["app_mode"] == "guest":
                     '</div>'
                     '<div class="score-pair">'
                     '<div class="score-box-neutral">'
-                    '<div style="font-size:0.78rem;color:#6E6A66;font-weight:600;">누적 별점</div>'
+                    '<div style="font-size:0.78rem;color:#6E6A66;font-weight:600;">실제 Airbnb 평점</div>'
                     f'<div style="font-size:1.4rem;font-weight:700;color:#2B2B2B;">{rating_num_txt}</div>'
                     '<div style="font-size:0.75rem;color:#7D7873;">전체 리뷰 기준</div>'
                     '</div>'
@@ -1033,7 +1033,7 @@ elif st.session_state["app_mode"] == "guest":
                     score_table_rows.append(
                         {
                             "평가 영역": d_lbl,
-                            "쾌적 점수": f"{d_sc:.1f}점" if pd.notna(d_sc) else "언급 부족",
+                            "쾌적 점수": f"{d_sc:.1f}점" if pd.notna(d_sc) else "알수없음",
                             "긍정 리뷰": int(row[f"{d_key}_positive"]),
                             "불편·혼합 리뷰": int(row[f"{d_key}_complaint"]),
                         }
@@ -1303,7 +1303,7 @@ elif st.session_state["app_mode"] == "host":
                     '</div>'
                     '<div class="score-pair">'
                     '<div class="score-box-neutral">'
-                    '<div style="font-size:0.74rem;color:#6E6A66;font-weight:600;">누적 별점</div>'
+                    '<div style="font-size:0.74rem;color:#6E6A66;font-weight:600;">실제 Airbnb 평점</div>'
                     f'<div style="font-size:1.24rem;font-weight:700;color:#2B2B2B;">{my_star}</div>'
                     '</div>'
                     '<div class="score-box-rose">'
@@ -1418,7 +1418,7 @@ elif st.session_state["app_mode"] == "host":
                         '</div>'
                         '<div class="score-pair">'
                         '<div class="score-box-neutral">'
-                        '<div style="font-size:0.74rem;color:#6E6A66;font-weight:600;">누적 별점</div>'
+                        '<div style="font-size:0.74rem;color:#6E6A66;font-weight:600;">실제 Airbnb 평점</div>'
                         f'<div style="font-size:1.24rem;font-weight:700;color:#2B2B2B;">{p_star}</div>'
                         '</div>'
                         '<div class="score-box-rose">'
@@ -1804,7 +1804,7 @@ elif st.session_state["app_mode"] == "research":
             '연구 질문 (RQ2): 여름철 더위 불편은 어떤 구체적 요인에서 발생하며, 기존 별점·AC 표기와 얼마나 다를까?</div>'
             '<div style="font-size:0.96rem;line-height:1.68;color:#3A3632;">'
             '• <strong>분석 결과:</strong> 134,798건 정밀 판정 결과, 단순 설비 부족뿐 아니라 <strong>창문 개방 시 야간 소음·보안 문제(S3)</strong>와 '
-            '<strong>사전 안내 불일치(S4)</strong>가 주요 원인으로 확인되었습니다. 또한 누적 별점 4.8점 이상이거나 AC가 표기된 숙소에서도 한여름 체감 불편이 다수 발생해 '
+            '<strong>사전 안내 불일치(S4)</strong>가 주요 원인으로 확인되었습니다. 또한 Airbnb 평점 4.8점 이상이거나 AC가 표기된 숙소에서도 한여름 체감 불편이 다수 발생해 '
             '기존 별점만으로는 여름 쾌적도를 판별하기 어렵다는 점을 입증했습니다.</div>'
             '</div>',
             unsafe_allow_html=True,
