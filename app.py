@@ -31,6 +31,16 @@ st.markdown(
         background-color: #F7F6F4;
     }
 
+    /* 노트북 화면 시선 분산을 줄이기 위한 본문 폭 중앙 정돈 */
+    .block-container,
+    div[data-testid="stMainBlockContainer"] {
+        max-width: 1120px !important;
+        padding-left: 2.2rem !important;
+        padding-right: 2.2rem !important;
+        padding-top: 2rem !important;
+        margin: 0 auto !important;
+    }
+
     /* 사이드바 네모형 대형 탭 메뉴 */
     section[data-testid="stSidebar"] {
         background-color: #FFFFFF;
@@ -40,9 +50,9 @@ st.markdown(
         width: 100%;
         text-align: left !important;
         justify-content: flex-start !important;
-        font-size: 1.08rem !important;
+        font-size: 1.06rem !important;
         font-weight: 600 !important;
-        padding: 0.85rem 1.05rem !important;
+        padding: 0.82rem 1rem !important;
         border-radius: 12px !important;
         margin-bottom: 8px !important;
         border: 1px solid #E8E3DD !important;
@@ -73,14 +83,14 @@ st.markdown(
         box-shadow: 0 2px 8px rgba(43, 43, 43, 0.03);
     }
     .brand-title {
-        font-size: 1.4rem;
+        font-size: 1.38rem;
         font-weight: 700;
         color: #D95B72;
         letter-spacing: -0.02em;
         margin: 0;
     }
     .brand-sub {
-        font-size: 0.94rem;
+        font-size: 0.93rem;
         color: #6E6A66;
         margin-top: 3px;
     }
@@ -95,7 +105,7 @@ st.markdown(
         box-shadow: 0 2px 10px rgba(43, 43, 43, 0.03);
     }
 
-    /* 호스트 모드 좌우 50:50 반반 큰 네모 카드 크기·높이 완전 통일 */
+    /* 호스트 모드 좌우 50:50 반반 큰 네모 카드 크기·하단선 완전 통일 */
     div[data-testid="stHorizontalBlock"]:has(.host-card-marker-left) {
         align-items: stretch !important;
     }
@@ -117,6 +127,7 @@ st.markdown(
     div[data-testid="stVerticalBlockBorderWrapper"]:has(.host-card-marker-left) {
         flex: 1 !important;
         height: 100% !important;
+        min-height: 445px !important;
         background-color: #FFFFFF !important;
         border: 1.5px solid #E6E0DA !important;
         border-radius: 16px !important;
@@ -126,6 +137,7 @@ st.markdown(
     div[data-testid="stVerticalBlockBorderWrapper"]:has(.host-card-marker-right) {
         flex: 1 !important;
         height: 100% !important;
+        min-height: 445px !important;
         background-color: #FFF9FA !important;
         border: 1.5px solid #F0C6CF !important;
         border-radius: 16px !important;
@@ -136,7 +148,7 @@ st.markdown(
     /* 별점 & 쾌적 점수 병렬 박스 */
     .score-pair {
         display: flex;
-        gap: 10px;
+        gap: 8px;
         align-items: center;
     }
     .score-box-neutral {
@@ -144,16 +156,16 @@ st.markdown(
         background: #F6F5F3;
         border: 1px solid #E5E1DC;
         border-radius: 12px;
-        padding: 9px 15px;
-        min-width: 108px;
+        padding: 8px 13px;
+        min-width: 98px;
     }
     .score-box-rose {
         text-align: center;
         background: #FDF1F3;
         border: 1px solid #F2C8D0;
         border-radius: 12px;
-        padding: 9px 15px;
-        min-width: 122px;
+        padding: 8px 13px;
+        min-width: 112px;
     }
 
     /* 기온 주의 안내 배너 */
@@ -172,10 +184,10 @@ st.markdown(
         background: #F4F2EF;
         color: #4A4642;
         border-radius: 999px;
-        padding: 4px 11px;
-        font-size: 0.85rem;
+        padding: 4px 10px;
+        font-size: 0.83rem;
         font-weight: 500;
-        margin-right: 6px;
+        margin-right: 5px;
         margin-bottom: 4px;
     }
     .tag-rose {
@@ -184,10 +196,10 @@ st.markdown(
         color: #B84359;
         border: 1px solid #F3CED6;
         border-radius: 999px;
-        padding: 4px 11px;
-        font-size: 0.85rem;
+        padding: 4px 10px;
+        font-size: 0.83rem;
         font-weight: 600;
-        margin-right: 6px;
+        margin-right: 5px;
         margin-bottom: 4px;
     }
 
@@ -196,7 +208,7 @@ st.markdown(
         background-color: #FDF0F3;
         border: 1px solid #F3CED6;
         color: #9E3348;
-        font-size: 0.96rem;
+        font-size: 0.95rem;
         font-weight: 700;
         padding: 8px 14px;
         border-radius: 10px;
@@ -219,7 +231,7 @@ st.markdown(
         color: #FFFFFF !important;
         text-decoration: none !important;
         font-weight: 700;
-        font-size: 0.95rem;
+        font-size: 0.94rem;
         padding: 10px 14px;
         border-radius: 10px;
         margin-top: 14px;
@@ -263,7 +275,7 @@ st.markdown(
         border-radius: 8px;
         padding: 10px 13px;
         margin-top: 9px;
-        font-size: 0.94rem;
+        font-size: 0.93rem;
         color: #2F2C29;
         line-height: 1.6;
     }
@@ -277,7 +289,7 @@ st.markdown(
         padding: 15px 18px;
         margin-bottom: 12px;
         line-height: 1.68;
-        font-size: 0.98rem;
+        font-size: 0.97rem;
     }
 
     /* 호스트 참고 리뷰 전체 출력 테이블 (잘림 없음) */
@@ -289,7 +301,7 @@ st.markdown(
         border-radius: 12px;
         overflow: hidden;
         border: 1px solid #E6E0DA;
-        font-size: 0.95rem;
+        font-size: 0.94rem;
     }
     .full-review-table th {
         background-color: #FDF0F3;
@@ -315,14 +327,14 @@ st.markdown(
         background-color: #F7F5F2;
         border-radius: 8px;
         color: #3A3632;
-        font-size: 0.93rem;
+        font-size: 0.92rem;
     }
 
     /* 연구 인사이트 대형 네모 탭 */
     div[data-testid="stTabs"] button[data-baseweb="tab"] {
-        font-size: 1.04rem !important;
+        font-size: 1.02rem !important;
         font-weight: 700 !important;
-        padding: 12px 22px !important;
+        padding: 12px 20px !important;
         border-radius: 10px 10px 0 0 !important;
         background-color: #F2EFEA !important;
         border: 1px solid #E5E0D8 !important;
@@ -1102,33 +1114,30 @@ elif st.session_state["app_mode"] == "host":
                 ascending=[False, False, False],
             )
 
-            h_query = st.text_input(
-                "숙소명으로 찾기",
-                placeholder="숙소명을 입력하거나 아래 목록에서 선택해 주세요",
-                key="h_query",
+            h_id_query = st.text_input(
+                "숙소 번호로 찾기",
+                placeholder="숙소 번호(ID)를 입력하면 해당 숙소를 바로 찾습니다",
+                key="h_id_query",
             )
-            if h_query.strip():
-                q_low = h_query.strip().lower()
-                filtered_h = h_pool[
-                    h_pool["listing_id"].str.lower().str.contains(q_low, na=False)
-                    | h_pool["name"].fillna("").str.lower().str.contains(q_low, na=False)
-                ]
+            if h_id_query.strip():
+                q_id = h_id_query.strip().lower()
+                filtered_h = h_pool[h_pool["listing_id"].str.lower().str.contains(q_id, na=False)]
             else:
-                filtered_h = h_pool.head(300)
+                filtered_h = h_pool
 
             if filtered_h.empty:
-                st.warning("일치하는 숙소가 없습니다. 다른 검색어로 입력해 주세요.")
+                st.warning("일치하는 숙소 번호가 없습니다. 번호를 다시 확인하거나 비워두고 아래에서 숙소명으로 검색해 주세요.")
                 st.stop()
 
             h_options = filtered_h["listing_id"].tolist()
             h_label_map = {}
-            for _, r in filtered_h.head(300).iterrows():
-                clean_n = strip_ids_from_text(str(r["name"] or "숙소명 미기재"))[:34]
+            for _, r in filtered_h.iterrows():
+                clean_n = strip_ids_from_text(str(r["name"] or "숙소명 미기재"))[:36]
                 dist_txt = str(r.get("district") or "").strip()
                 h_label_map[r["listing_id"]] = f"{clean_n} ({dist_txt})" if dist_txt else clean_n
 
             target_lid = st.selectbox(
-                "진단할 숙소 선택",
+                "진단할 숙소 선택 (목록 선택 또는 숙소명 타이핑 검색)",
                 options=h_options,
                 format_func=lambda x: h_label_map.get(x, x),
                 key="target_lid_sel",
@@ -1203,15 +1212,16 @@ elif st.session_state["app_mode"] == "host":
             )
 
         # =========================================================
-        # 내 숙소 vs 동일 조건 우수 대응 숙소 (완전 동일한 50:50 반반 큰 네모)
+        # 내 숙소 vs 동일 조건 우수 대응 숙소 (하단 테두리 선까지 완전히 동일한 50:50 큰 네모)
         # =========================================================
         col_me, col_peer = st.columns(2, gap="large")
 
         with col_me:
             with st.container(border=True):
+                # 오른쪽 카드 상단 선택바(높이 44px)와 상단 줄 높이를 동일하게 맞춤
                 st.markdown(
                     '<span class="host-card-marker-left" style="display:none;"></span>'
-                    '<div style="min-height:38px;display:flex;align-items:center;margin-bottom:4px;">'
+                    '<div style="height:44px;display:flex;align-items:center;margin-bottom:6px;">'
                     '<span class="tag-soft">내 숙소 · 진단 대상</span>'
                     '</div>',
                     unsafe_allow_html=True,
@@ -1243,9 +1253,9 @@ elif st.session_state["app_mode"] == "host":
                         )
 
                 me_body_html = (
-                    '<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;">'
-                    '<div style="flex:1;min-width:190px;">'
-                    f'<div style="font-size:1.18rem;font-weight:700;margin:2px 0 8px 0;">{clean_target_name}</div>'
+                    '<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;min-height:94px;">'
+                    '<div style="flex:1;min-width:170px;">'
+                    f'<div style="font-size:1.15rem;font-weight:700;margin:2px 0 8px 0;">{clean_target_name}</div>'
                     f'<div><span class="tag-soft">{t_row["district"]}</span>'
                     f'<span class="tag-soft">{t_row["room_type"]}</span>'
                     f'<span class="tag-soft">AC: {t_row["ac_status"]}</span>'
@@ -1253,16 +1263,16 @@ elif st.session_state["app_mode"] == "host":
                     '</div>'
                     '<div class="score-pair">'
                     '<div class="score-box-neutral">'
-                    '<div style="font-size:0.75rem;color:#6E6A66;font-weight:600;">누적 별점</div>'
-                    f'<div style="font-size:1.3rem;font-weight:700;">{my_star}</div>'
+                    '<div style="font-size:0.74rem;color:#6E6A66;font-weight:600;">누적 별점</div>'
+                    f'<div style="font-size:1.26rem;font-weight:700;">{my_star}</div>'
                     '</div>'
                     '<div class="score-box-rose">'
-                    '<div style="font-size:0.75rem;color:#B84359;font-weight:600;">여름 쾌적점수</div>'
-                    f'<div style="font-size:1.3rem;font-weight:700;color:#C9556B;">{my_overall:.1f}점</div>'
+                    '<div style="font-size:0.74rem;color:#B84359;font-weight:600;">여름 쾌적점수</div>'
+                    f'<div style="font-size:1.26rem;font-weight:700;color:#C9556B;">{my_overall:.1f}점</div>'
                     '</div>'
                     '</div>'
                     '</div>'
-                    '<div style="font-size:0.9rem;font-weight:600;color:#4A4642;margin:16px 0 8px 0;">영역별 쾌적 점수</div>'
+                    '<div style="font-size:0.9rem;font-weight:600;color:#4A4642;margin:14px 0 8px 0;">영역별 쾌적 점수</div>'
                     f'{"".join(me_rows_html)}'
                 )
                 st.markdown(me_body_html, unsafe_allow_html=True)
@@ -1272,7 +1282,7 @@ elif st.session_state["app_mode"] == "host":
                 if peer_profiles.empty:
                     st.markdown(
                         '<span class="host-card-marker-right" style="display:none;"></span>'
-                        '<div style="min-height:38px;display:flex;align-items:center;margin-bottom:4px;">'
+                        '<div style="height:44px;display:flex;align-items:center;margin-bottom:6px;">'
                         '<span class="tag-soft">비교 숙소</span>'
                         '</div>'
                         '<div style="font-size:1.15rem;font-weight:700;margin:10px 0 8px 0;">비슷한 조건의 비교 숙소가 없습니다</div>'
@@ -1288,7 +1298,7 @@ elif st.session_state["app_mode"] == "host":
 
                     peer_lbls = {}
                     for _, pr in peer_profiles.iterrows():
-                        p_nm = strip_ids_from_text(str(pr["name"] or "비교 숙소"))[:22]
+                        p_nm = strip_ids_from_text(str(pr["name"] or "비교 숙소"))[:20]
                         p_st = f"★{pr['review_scores_rating']:.2f}" if pd.notna(pr["review_scores_rating"]) else ""
                         peer_lbls[pr["peer_listing_id"]] = f"🔄 {p_nm} ({p_st} · {pr['distance_km']:.2f}km)"
 
@@ -1306,7 +1316,7 @@ elif st.session_state["app_mode"] == "host":
                     with top_lbl_c:
                         st.markdown(
                             '<span class="host-card-marker-right" style="display:none;"></span>'
-                            f'<div style="min-height:38px;display:flex;align-items:center;">'
+                            f'<div style="height:44px;display:flex;align-items:center;">'
                             f'<span class="tag-rose">{role_text}</span>'
                             f'</div>',
                             unsafe_allow_html=True,
@@ -1357,9 +1367,9 @@ elif st.session_state["app_mode"] == "host":
                             )
 
                     peer_body_html = (
-                        '<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;">'
-                        '<div style="flex:1;min-width:190px;">'
-                        f'<div style="font-size:1.18rem;font-weight:700;margin:2px 0 8px 0;">{clean_peer_name}</div>'
+                        '<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;min-height:94px;">'
+                        '<div style="flex:1;min-width:170px;">'
+                        f'<div style="font-size:1.15rem;font-weight:700;margin:2px 0 8px 0;">{clean_peer_name}</div>'
                         f'<div><span class="tag-rose">거리 {selected_peer_row["distance_km"]:.2f}km</span>'
                         f'<span class="tag-soft">{p_price_txt}</span>'
                         f'<span class="tag-soft">기온차 {selected_peer_row["temperature_gap_c"]:.1f}°C</span>'
@@ -1367,16 +1377,16 @@ elif st.session_state["app_mode"] == "host":
                         '</div>'
                         '<div class="score-pair">'
                         '<div class="score-box-neutral">'
-                        '<div style="font-size:0.75rem;color:#6E6A66;font-weight:600;">누적 별점</div>'
-                        f'<div style="font-size:1.3rem;font-weight:700;">{p_star}</div>'
+                        '<div style="font-size:0.74rem;color:#6E6A66;font-weight:600;">누적 별점</div>'
+                        f'<div style="font-size:1.26rem;font-weight:700;">{p_star}</div>'
                         '</div>'
                         '<div class="score-box-rose">'
-                        '<div style="font-size:0.75rem;color:#B84359;font-weight:600;">여름 쾌적점수</div>'
-                        f'<div style="font-size:1.3rem;font-weight:700;color:#C9556B;">{p_overall:.1f}점</div>'
+                        '<div style="font-size:0.74rem;color:#B84359;font-weight:600;">여름 쾌적점수</div>'
+                        f'<div style="font-size:1.26rem;font-weight:700;color:#C9556B;">{p_overall:.1f}점</div>'
                         '</div>'
                         '</div>'
                         '</div>'
-                        '<div style="font-size:0.9rem;font-weight:600;color:#B84359;margin:16px 0 8px 0;">비교 숙소 영역별 점수</div>'
+                        '<div style="font-size:0.9rem;font-weight:600;color:#B84359;margin:14px 0 8px 0;">비교 숙소 영역별 점수</div>'
                         f'{"".join(peer_rows_html)}'
                     )
                     st.markdown(peer_body_html, unsafe_allow_html=True)
@@ -1572,7 +1582,7 @@ elif st.session_state["app_mode"] == "host":
                 st.markdown("## 📋 호스트 폭염 대응 안내서")
                 if adv.get("intro"):
                     st.markdown(
-                        f"<p style='font-size:1.05rem; line-height:1.72; color:#3A3632; margin-bottom:14px;'>{adv['intro']}</p>",
+                        f"<p style='font-size:1.04rem; line-height:1.72; color:#3A3632; margin-bottom:14px;'>{adv['intro']}</p>",
                         unsafe_allow_html=True,
                     )
 
@@ -1586,7 +1596,7 @@ elif st.session_state["app_mode"] == "host":
                             t_txt = strip_ids_from_text(str(iss.get("title", "")))
                             d_txt = strip_ids_from_text(str(iss.get("detail", "")))
                             st.markdown(
-                                f"<div style='margin-bottom:12px; font-size:0.98rem; line-height:1.68;'>"
+                                f"<div style='margin-bottom:12px; font-size:0.97rem; line-height:1.68;'>"
                                 f"• <strong>{t_txt}:</strong> {d_txt}</div>",
                                 unsafe_allow_html=True,
                             )
@@ -1630,7 +1640,7 @@ elif st.session_state["app_mode"] == "host":
                         pt_txt = strip_ids_from_text(str(pi.get("title", "")))
                         pd_txt = strip_ids_from_text(str(pi.get("detail", "")))
                         st.markdown(
-                            f"<div style='margin-bottom:10px; font-size:0.98rem; line-height:1.7;'>"
+                            f"<div style='margin-bottom:10px; font-size:0.97rem; line-height:1.7;'>"
                             f"• <strong>{pt_txt}:</strong> {pd_txt}</div>",
                             unsafe_allow_html=True,
                         )
@@ -1647,7 +1657,7 @@ elif st.session_state["app_mode"] == "host":
                         p_met = strip_ids_from_text(str(plan.get("method", "")))
                         plan_html = (
                             f'<div class="action-item-box">'
-                            f'<div style="font-size:1.04rem;font-weight:700;color:#2B2B2B;margin-bottom:8px;">'
+                            f'<div style="font-size:1.03rem;font-weight:700;color:#2B2B2B;margin-bottom:8px;">'
                             f'{idx_p}. {p_title}</div>'
                             f'<div style="margin-bottom:6px;color:#4A4642;">'
                             f'<strong>• 관련 상황:</strong> {p_sit}</div>'
