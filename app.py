@@ -30,14 +30,42 @@ st.markdown(
         background-color: #F7F6F4;
     }
 
+    /* 사이드바 네모난 대형 탭 메뉴 스타일 */
     section[data-testid="stSidebar"] {
         background-color: #FFFFFF;
-        border-right: 1px solid #ECE8E4;
+        border-right: 1px solid #EAE5E0;
+    }
+    section[data-testid="stSidebar"] div.stButton > button {
+        width: 100%;
+        text-align: left !important;
+        justify-content: flex-start !important;
+        font-size: 1.05rem !important;
+        font-weight: 600 !important;
+        padding: 0.78rem 1rem !important;
+        border-radius: 12px !important;
+        margin-bottom: 6px !important;
+        border: 1px solid #E8E3DD !important;
+        background-color: #FAF9F7 !important;
+        color: #3A3632 !important;
+        transition: all 0.18s ease;
+    }
+    section[data-testid="stSidebar"] div.stButton > button:hover {
+        border-color: #DF6A80 !important;
+        background-color: #FFF5F7 !important;
+        color: #B84359 !important;
+    }
+    section[data-testid="stSidebar"] div.stButton > button[kind="primary"] {
+        background-color: #FDF0F3 !important;
+        border: 1.5px solid #DF6A80 !important;
+        color: #B84359 !important;
+        font-weight: 700 !important;
+        box-shadow: 0 2px 6px rgba(223, 106, 128, 0.12) !important;
     }
 
+    /* 상단 브랜드 바 */
     .brand-header {
         background: #FFFFFF;
-        border: 1px solid #ECE8E4;
+        border: 1px solid #EAE5E0;
         border-radius: 16px;
         padding: 16px 22px;
         margin-bottom: 18px;
@@ -56,6 +84,7 @@ st.markdown(
         margin-top: 2px;
     }
 
+    /* 공통 카드 */
     .soft-card {
         background: #FFFFFF;
         border: 1px solid #EAE5E0;
@@ -66,13 +95,14 @@ st.markdown(
     }
     .soft-card-rose {
         background: #FFF9FA;
-        border: 1px solid #F3CFD6;
+        border: 1px solid #F2CFD6;
         border-radius: 16px;
-        padding: 20px 22px;
+        padding: 18px 20px;
         margin-bottom: 14px;
         box-shadow: 0 2px 10px rgba(217, 91, 114, 0.05);
     }
 
+    /* 별점 & 쾌적 점수 병렬 박스 */
     .score-pair {
         display: flex;
         gap: 10px;
@@ -95,6 +125,7 @@ st.markdown(
         min-width: 118px;
     }
 
+    /* 기온 주의 안내 배너 */
     .alert-soft {
         background: #FFF7F5;
         border: 1px solid #F3D1C8;
@@ -104,6 +135,7 @@ st.markdown(
         margin-bottom: 16px;
     }
 
+    /* 태그 뱃지 */
     .tag-soft {
         display: inline-block;
         background: #F4F2EF;
@@ -128,42 +160,47 @@ st.markdown(
         margin-bottom: 4px;
     }
 
+    /* 숙소 바로가기 북마크 카드 (시인성 강조) */
     .bookmark-box {
-        background: #FAF8F6;
-        border: 1px solid #E6E0DA;
+        background: linear-gradient(135deg, #FFF5F7 0%, #FDF0F3 100%);
+        border: 1.5px solid #E89AA8;
         border-radius: 14px;
         padding: 16px 18px;
-        height: 100%;
+        margin-bottom: 10px;
+        box-shadow: 0 3px 10px rgba(217, 91, 114, 0.08);
     }
 
-    .guide-section {
-        background: #FFFFFF;
-        border: 1px solid #ECE7E2;
-        border-radius: 14px;
-        padding: 16px 20px;
-        margin-bottom: 12px;
+    /* 링크 버튼 색감 강조 */
+    a[data-testid="stLinkButton"] {
+        background-color: #DF6A80 !important;
+        color: #FFFFFF !important;
+        border: none !important;
+        border-radius: 10px !important;
+        font-weight: 600 !important;
+        box-shadow: 0 2px 6px rgba(223, 106, 128, 0.25) !important;
     }
-    .guide-ref-box {
-        background: #FBF6F7;
-        border: 1px solid #F0D5DA;
-        border-radius: 14px;
-        padding: 16px 20px;
-        margin-bottom: 12px;
-    }
-    .guide-tip-box {
-        background: #F8FAF9;
-        border: 1px solid #DCE7E2;
-        border-radius: 14px;
-        padding: 16px 20px;
-        margin-bottom: 12px;
+    a[data-testid="stLinkButton"]:hover {
+        background-color: #C9556B !important;
+        color: #FFFFFF !important;
     }
 
+    /* 선물 박스형 AI 개선안 트리거 */
+    .gift-box-wrap {
+        background: linear-gradient(180deg, #FFF8F9 0%, #FFFFFF 100%);
+        border: 1.5px dashed #E598A6;
+        border-radius: 18px;
+        padding: 18px 20px 12px 20px;
+        text-align: center;
+        margin: 8px 0 6px 0;
+    }
+
+    /* 리뷰 카드 & 번역 카드 */
     .review-card {
         background: #FFFFFF;
         border: 1px solid #ECE8E4;
         border-left: 3px solid #D5CFC9;
         border-radius: 10px;
-        padding: 12px 15px;
+        padding: 13px 16px;
         margin-bottom: 10px;
     }
     .review-card-pos {
@@ -174,7 +211,43 @@ st.markdown(
         border-left-color: #DF6B5B;
         background: #FFFCFB;
     }
+    .review-ko-box {
+        background: #F8F6F4;
+        border-radius: 8px;
+        padding: 8px 12px;
+        margin-top: 8px;
+        font-size: 0.88rem;
+        color: #3E3A36;
+        line-height: 1.55;
+    }
 
+    /* 연구 인사이트 대형 네모 탭 */
+    div[data-testid="stTabs"] button[data-baseweb="tab"] {
+        font-size: 1.02rem !important;
+        font-weight: 700 !important;
+        padding: 12px 22px !important;
+        border-radius: 10px 10px 0 0 !important;
+        background-color: #F2EFEA !important;
+        border: 1px solid #E5E0D8 !important;
+        margin-right: 6px !important;
+        color: #4A4642 !important;
+    }
+    div[data-testid="stTabs"] button[data-baseweb="tab"][aria-selected="true"] {
+        background-color: #FFFFFF !important;
+        border-top: 3px solid #DF6A80 !important;
+        color: #B84359 !important;
+    }
+
+    .rq-summary-box {
+        background: #FFFFFF;
+        border: 1px solid #E8E3DD;
+        border-left: 4px solid #DF6A80;
+        border-radius: 12px;
+        padding: 15px 18px;
+        margin-bottom: 14px;
+    }
+
+    /* 기본 프라이머리 버튼 */
     div.stButton > button[kind="primary"] {
         background-color: #DF6A80;
         color: #FFFFFF;
@@ -193,7 +266,7 @@ st.markdown(
 )
 
 # =========================================================
-# 2. 상수 및 데이터 로더
+# 2. 상수 및 유틸리티 함수
 # =========================================================
 FIXED_HOST_MODEL = "deepseek/deepseek-v4-flash"
 
@@ -212,18 +285,28 @@ BARRIER_LABELS = {
     "S5_host_delay_or_inaction": "호스트 응대 지연",
 }
 
-DEFAULT_HOST_PROMPT = """당신은 숙소 호스트의 여름철 폭염 대응 개선안을 따뜻하고 현실적으로 제안하는 안내자입니다.
-입력 JSON에는 대상 숙소, 동일 조건 비교 숙소, 판정 요약과 실제 리뷰 원문이 있습니다.
-작성 원칙:
-1. 리뷰 원문에 나타난 사실만 근거로 삼으세요. review_id나 숙소 ID, 내부 변수명/컬럼명은 본문에 절대 적지 마세요.
-2. 단순 에어컨 미구비와 작동/냉방력 문제를 구분하고, 기록이 없는 항목을 임의로 단정하지 마세요.
-3. 숙소의 위치와 건물 특성(예: 유럽 도심·역사적 건축물 등 외부 실외기나 신규 에어컨 설치가 어려운 여건)을 고려해, 당장 실행 가능한 운영·차광·환기·안내 중심의 현실적인 방안을 우선 제안하세요.
-4. 어조는 강압적 지시("~하십시오")가 아니라 "~하시면 좋을 것 같습니다", "~하면 손님들의 불편을 줄이는 데 도움이 될 것 같습니다"처럼 부드럽고 정중한 권유형으로 작성하세요.
-5. 출력은 반드시 아래 세 부분으로 구성하세요.
-[현재 문제와 근거]
-[유사 숙소에서 참고할 점]
-[우선 개선안 3개]
-각 개선안에는 관련 낮/밤 기온 상황과 현실적인 실행 방법을 담아 주세요. 비용이나 효과 수치는 임의로 지어내지 마세요.
+HOST_JSON_PROMPT = """당신은 숙소 호스트의 여름철 폭염 대응 개선안을 따뜻하고 현실적으로 제안하는 안내자입니다.
+입력 JSON에는 대상 숙소, 동일 조건 비교 숙소, 그리고 실제 게스트 리뷰 목록(reviews_to_translate)이 있습니다.
+
+작성 규칙:
+1. 리뷰 원문에 있는 사실만 근거로 삼으세요. 숙소 ID, review_id, 내부 변수명이나 영문 컬럼명은 절대 적지 마세요.
+2. 단순 에어컨 미구비와 작동·냉방력 한계를 구분하고, 기록이 없는 항목을 임의로 단정하지 마세요.
+3. 유럽 도심이나 오래된 건물 등 에어컨·실외기 추가 설치가 어려운 현실적 여건을 반영해, 당장 실천 가능한 운영·차광·환기·안내 위주로 제안하세요.
+4. 어조는 "~하십시오" 대신 "~하시면 좋을 것 같습니다", "~하면 손님들의 불편을 줄이는 데 도움이 될 것 같습니다"처럼 부드럽고 정중한 권유형으로 작성하세요.
+5. 반드시 아래 키를 가진 순수 JSON 객체만 출력하세요.
+
+출력 JSON 형식:
+{
+  "intro": "호스트님께 전하는 따뜻한 2문장 인사 및 요약",
+  "current_issues": "현재 문제와 근거를 2~3개 불릿 포인트(- **핵심 제목:** 설명)로 명확히 줄바꿈하여 작성",
+  "peer_insights": "동일 조건 비교 숙소에서 참고할 점을 1~2개 불릿 포인트(- **핵심 제목:** 설명)로 작성 (비교 숙소가 없으면 내 숙소 강점 및 보완 방향 작성)",
+  "action_plans": "우선 개선안 3가지를 번호 목록으로 작성. 각 항목은 **1. 개선안 제목** 다음 줄에 - **관련 상황:** ... / - **실행 방법:** ... 형태로 줄바꿈하여 가독성 있게 작성",
+  "review_translations": [
+    "reviews_to_translate의 0번째 리뷰에 대한 자연스러운 한국어 번역",
+    "reviews_to_translate의 1번째 리뷰에 대한 자연스러운 한국어 번역"
+  ]
+}
+
 입력: {benchmark_payload}"""
 
 
@@ -243,11 +326,71 @@ def get_openrouter_key() -> str:
 def strip_ids_from_text(text: str) -> str:
     if not text:
         return ""
-    # 괄호 안의 ID 표기 제거 예: (ID: 12345), (review_id: ...), (123456789)
     cleaned = re.sub(r"\s*\((?:ID|id|review_id|listing_id)?\s*:?\s*[A-Za-z0-9_-]{5,}\)", "", text)
     cleaned = re.sub(r"\b\d{7,}\b", "", cleaned)
     cleaned = re.sub(r"\s{2,}", " ", cleaned)
     return cleaned.strip()
+
+
+def fmt_ymd(val) -> str:
+    """날짜를 'YYYY년 M월 D일' 형식으로 변환 (00:00:00 제거)"""
+    if pd.isna(val):
+        return "여름 시즌"
+    s = str(val).strip()
+    m = re.search(r"(\d{4})[-/.](\d{1,2})[-/.](\d{1,2})", s)
+    if m:
+        return f"{int(m.group(1))}년 {int(m.group(2))}월 {int(m.group(3))}일"
+    m_ym = re.search(r"(\d{4})[-/.](\d{1,2})", s)
+    if m_ym:
+        return f"{int(m_ym.group(1))}년 {int(m_ym.group(2))}월"
+    return s.replace("00:00:00", "").strip() or "여름 시즌"
+
+
+def fmt_ym(val) -> str:
+    """날짜를 'YYYY년 M월' 형식으로 변환 (시·분·초·일 제거)"""
+    if pd.isna(val):
+        return "여름 시즌"
+    s = str(val).strip()
+    m = re.search(r"(\d{4})[-/.](\d{1,2})", s)
+    if m:
+        return f"{int(m.group(1))}년 {int(m.group(2))}월"
+    return s.replace("00:00:00", "").strip() or "여름 시즌"
+
+
+def translate_reviews_batch(texts: list, api_key: str) -> list:
+    if not texts:
+        return []
+    if not api_key:
+        return []
+    prompt = (
+        "다음 숙소 게스트 리뷰 원문(영어·프랑스어 등)을 발표 자료에서 읽기 좋도록 자연스럽고 정확한 한국어로 번역해 주세요. "
+        "반드시 입력과 동일한 길이의 JSON 문자열 배열([\"번역1\", \"번역2\", ...])만 출력하세요.\n\n"
+        f"원문 목록: {json.dumps(texts, ensure_ascii=False)}"
+    )
+    try:
+        resp = requests.post(
+            "https://openrouter.ai/api/v1/chat/completions",
+            headers={
+                "Authorization": f"Bearer {api_key}",
+                "Content-Type": "application/json",
+            },
+            json={
+                "model": FIXED_HOST_MODEL,
+                "messages": [{"role": "user", "content": prompt}],
+                "temperature": 0.1,
+            },
+            timeout=45,
+        )
+        resp.raise_for_status()
+        content = resp.json()["choices"][0]["message"]["content"].strip()
+        m = re.search(r"\[.*\]", content, re.DOTALL)
+        if m:
+            arr = json.loads(m.group(0))
+            if isinstance(arr, list):
+                return [str(x) for x in arr]
+    except Exception:
+        pass
+    return []
 
 
 @st.cache_resource
@@ -377,7 +520,7 @@ def load_core_data(demo_dir: Path, tab_dir: Path):
     if tbin_path.exists():
         temp_bins_df = pd.read_csv(tbin_path)
 
-    return profiles, peers, evidence, DEFAULT_HOST_PROMPT, temp_bins_df
+    return profiles, peers, evidence, temp_bins_df
 
 
 @st.cache_data(show_spinner=False)
@@ -431,10 +574,10 @@ if not DEMO_DIR.exists():
     st.error(f"`demo` 폴더를 찾을 수 없습니다. 경로를 확인해 주세요: `{DEMO_DIR}`")
     st.stop()
 
-profiles_df, peers_df, evidence_df, host_prompt_template, temp_bins_df = load_core_data(DEMO_DIR, TABLES_DIR)
+profiles_df, peers_df, evidence_df, temp_bins_df = load_core_data(DEMO_DIR, TABLES_DIR)
 
 # =========================================================
-# 3. 왼쪽 사이드바 탭 메뉴
+# 3. 왼쪽 사이드바 네모형 탭 메뉴 (이모지 포함 · 큰 글씨)
 # =========================================================
 if "app_mode" not in st.session_state:
     st.session_state["app_mode"] = "landing"
@@ -443,25 +586,25 @@ if "guest_searched" not in st.session_state:
 if "host_searched" not in st.session_state:
     st.session_state["host_searched"] = False
 
-mode_labels = {
-    "landing": "처음 화면",
-    "guest": "게스트 모드",
-    "host": "호스트 모드",
-    "research": "연구 인사이트",
-}
-label_to_mode = {v: k for k, v in mode_labels.items()}
+NAV_ITEMS = [
+    ("landing", "🏠 처음 화면"),
+    ("guest", "🧳 게스트 모드"),
+    ("host", "🛠️ 호스트 모드"),
+    ("research", "📊 연구 인사이트"),
+]
 
 with st.sidebar:
-    st.markdown("### 메뉴")
-    chosen_nav = st.radio(
-        "이동할 화면 선택",
-        options=list(mode_labels.values()),
-        index=list(mode_labels.keys()).index(st.session_state["app_mode"]),
-        label_visibility="collapsed",
-    )
-    if label_to_mode[chosen_nav] != st.session_state["app_mode"]:
-        st.session_state["app_mode"] = label_to_mode[chosen_nav]
-        st.rerun()
+    st.markdown("### 메뉴 선택")
+    for mode_key, mode_text in NAV_ITEMS:
+        is_active = st.session_state["app_mode"] == mode_key
+        if st.button(
+            mode_text,
+            key=f"nav_btn_{mode_key}",
+            type="primary" if is_active else "secondary",
+            use_container_width=True,
+        ):
+            st.session_state["app_mode"] = mode_key
+            st.rerun()
 
     st.divider()
     st.caption("파리 · 포르투 여름철 숙소 쾌적 진단 및 호스트 안내")
@@ -491,7 +634,7 @@ if st.session_state["app_mode"] == "landing":
         st.markdown(
             '<div class="soft-card">'
             '<span class="tag-rose">게스트 안내</span>'
-            '<h4 style="margin:6px 0 10px 0;">게스트로 입장하기</h4>'
+            '<h4 style="margin:6px 0 10px 0;">🧳 게스트로 입장하기</h4>'
             '<p style="color:#55514D; font-size:0.92rem; line-height:1.65; margin:0;">'
             '• 파리 구·포르투 프레게지아, 유형, 예산, 관심 영역을 고른 뒤 검색<br>'
             '• 기존 누적 별점과 여름철 쾌적 점수를 나란히 비교한 상위 5곳 확인<br>'
@@ -506,7 +649,7 @@ if st.session_state["app_mode"] == "landing":
         st.markdown(
             '<div class="soft-card">'
             '<span class="tag-rose">호스트 안내</span>'
-            '<h4 style="margin:6px 0 10px 0;">호스트로 입장하기</h4>'
+            '<h4 style="margin:6px 0 10px 0;">🛠️ 호스트로 입장하기</h4>'
             '<p style="color:#55514D; font-size:0.92rem; line-height:1.65; margin:0;">'
             '• 내 숙소를 고르고 검색하면 기온 상승 구간 안내 확인<br>'
             '• 비슷한 조건의 우수 대응 이웃 숙소와 좌우 반반 비교<br>'
@@ -521,7 +664,7 @@ if st.session_state["app_mode"] == "landing":
 # 5. [게스트 모드] 조건 선택 -> 검색 버튼 클릭 시 결과 출력
 # =========================================================
 elif st.session_state["app_mode"] == "guest":
-    st.markdown("### 게스트 모드 · 여름철 쾌적 숙소 찾기")
+    st.markdown("### 🧳 게스트 모드 · 여름철 쾌적 숙소 찾기")
 
     with st.container(border=True):
         g1, g2, g3, g4 = st.columns([1.1, 1.7, 1.3, 1.3])
@@ -716,7 +859,6 @@ elif st.session_state["app_mode"] == "guest":
                 )
                 st.markdown(card_html, unsafe_allow_html=True)
 
-                # 영역별 경험 점수 표 (메인 카드 아래 깔끔한 표 형식)
                 score_table_rows = []
                 for d_key, (d_lbl, _) in DOMAIN_META.items():
                     d_sc = row[f"score_{d_key}"]
@@ -734,7 +876,6 @@ elif st.session_state["app_mode"] == "guest":
                     hide_index=True,
                 )
 
-                # 펼치기 영역: 위쪽 좌(평가 건수 표) / 우(숙소 북마크 카드), 아래쪽(게스트 리뷰 전체)
                 with st.expander(f"추천 {rank_idx}순위 상세 정보 및 실제 게스트 리뷰 보기"):
                     top_l, top_r = st.columns([1.25, 1], gap="medium")
 
@@ -754,23 +895,28 @@ elif st.session_state["app_mode"] == "guest":
 
                     with top_r:
                         st.markdown("**숙소 바로가기 북마크**")
-                        url_val = row["listing_url"] if pd.notna(row.get("listing_url")) and str(row.get("listing_url")).strip() else None
+                        url_val = (
+                            row["listing_url"]
+                            if pd.notna(row.get("listing_url")) and str(row.get("listing_url")).strip()
+                            else None
+                        )
                         bookmark_html = (
                             '<div class="bookmark-box">'
-                            '<div style="font-size:0.75rem;font-weight:700;color:#B84359;margin-bottom:6px;">AIRBNB LISTING BOOKMARK</div>'
-                            f'<div style="font-size:1.0rem;font-weight:700;color:#2B2B2B;margin-bottom:6px;">{clean_name}</div>'
-                            f'<div style="font-size:0.84rem;color:#5E5A56;margin-bottom:10px;">{row["district"]} · {row["room_type"]} · {price_txt}</div>'
-                            f'<div style="font-size:0.84rem;color:#3E3A36;">기존 별점 {rating_num_txt} · 쾌적 점수 {row["exp_score"]:.1f}점</div>'
+                            '<div style="font-size:0.75rem;font-weight:700;color:#C9556B;margin-bottom:6px;">🏡 AIRBNB 숙소 바로가기</div>'
+                            f'<div style="font-size:1.02rem;font-weight:700;color:#2B2B2B;margin-bottom:6px;">{clean_name}</div>'
+                            f'<div style="font-size:0.85rem;color:#5E5A56;margin-bottom:8px;">{row["district"]} · {row["room_type"]} · {price_txt}</div>'
+                            f'<div style="font-size:0.84rem;font-weight:600;color:#B84359;">기존 별점 {rating_num_txt} · 쾌적 점수 {row["exp_score"]:.1f}점</div>'
                             '</div>'
                         )
                         st.markdown(bookmark_html, unsafe_allow_html=True)
                         if url_val:
-                            st.link_button("에어비앤비 숙소 페이지 열기", url_val, use_container_width=True)
+                            st.link_button("🔗 에어비앤비 숙소 페이지 열기", url_val, use_container_width=True)
                         else:
                             st.caption("연결된 숙소 링크가 없습니다.")
 
                     st.markdown("---")
                     st.markdown("**실제 여름철 게스트 리뷰**")
+
                     lid_revs = ev_sub_all[ev_sub_all["listing_id"] == lid].copy()
                     if lid_revs.empty:
                         st.caption("표시할 상세 리뷰가 없습니다.")
@@ -779,7 +925,11 @@ elif st.session_state["app_mode"] == "guest":
                         lid_revs = lid_revs.sort_values(
                             by=["is_night", "prefer_for_display", "date"], ascending=[False, False, False]
                         )
-                        for _, rv in lid_revs.head(6).iterrows():
+                        top_revs = lid_revs.head(6).reset_index(drop=True)
+                        tr_key = f"guest_rev_tr_{lid}"
+                        translations = st.session_state.get(tr_key, [])
+
+                        for r_i, rv in top_revs.iterrows():
                             pol = str(rv.get("cooling_equipment_llm_polarity", ""))
                             rev_cls = (
                                 "review-card review-card-pos"
@@ -790,22 +940,48 @@ elif st.session_state["app_mode"] == "guest":
                             active_s = [lbl for col, lbl in BARRIER_LABELS.items() if str(rv.get(col, "0")) == "1"]
                             note_txt = ", ".join(active_s) if active_s else "특이 불편 언급 없음"
                             clean_comment = strip_ids_from_text(str(rv.get("comments", "")))
+                            date_ymd = fmt_ymd(rv.get("date"))
+
+                            ko_block = ""
+                            if r_i < len(translations) and translations[r_i]:
+                                ko_block = f'<div class="review-ko-box">🇰🇷 <strong>한글 번역:</strong> {translations[r_i]}</div>'
 
                             rv_html = (
                                 f'<div class="{rev_cls}">'
                                 f'<div style="font-size:0.78rem;color:#6E6A66;margin-bottom:5px;">'
-                                f'{rv.get("date", "")} · <strong>{time_lbl}</strong></div>'
+                                f'{date_ymd} · <strong>{time_lbl}</strong></div>'
                                 f'<div style="font-size:0.9rem;line-height:1.55;color:#2B2B2B;">"{clean_comment}"</div>'
+                                f'{ko_block}'
                                 f'<div style="font-size:0.78rem;color:#78736E;margin-top:6px;">참고 포인트: {note_txt}</div>'
                                 f'</div>'
                             )
                             st.markdown(rv_html, unsafe_allow_html=True)
 
+                        # 리뷰 하단 오른쪽 번역 버튼
+                        _, btn_tr_col = st.columns([3.2, 1.2])
+                        with btn_tr_col:
+                            if st.button("🌐 리뷰 한글로 번역하기", key=f"btn_tr_{lid}", use_container_width=True):
+                                api_k = get_openrouter_key()
+                                raw_list = [strip_ids_from_text(str(x)) for x in top_revs["comments"].tolist()]
+                                with st.spinner("리뷰를 한국어로 번역하는 중입니다..."):
+                                    tr_res = translate_reviews_batch(raw_list, api_k)
+                                    if tr_res:
+                                        st.session_state[tr_key] = tr_res
+                                        st.rerun()
+                                    else:
+                                        # API 키 미설정 시 한국어 요약 컬럼이 있으면 대체 표시
+                                        fallback_ko = [
+                                            str(x) if pd.notna(x) and str(x).strip() else "번역 키가 연결되지 않았습니다."
+                                            for x in top_revs.get("evidence_summary_ko", pd.Series([""] * len(top_revs)))
+                                        ]
+                                        st.session_state[tr_key] = fallback_ko
+                                        st.rerun()
+
 # =========================================================
-# 6. [호스트 모드] 검색 버튼 -> 기후 경보 -> 50:50 반반 비교 -> 개선안
+# 6. [호스트 모드] 검색 버튼 -> 기후 경보 -> 50:50 반반 비교 -> 선물 개선안
 # =========================================================
 elif st.session_state["app_mode"] == "host":
-    st.markdown("### 호스트 모드 · 내 숙소 진단 및 우수 이웃 숙소 비교")
+    st.markdown("### 🛠️ 호스트 모드 · 내 숙소 진단 및 우수 이웃 숙소 비교")
 
     with st.container(border=True):
         h1, h2 = st.columns([1.1, 2.4])
@@ -821,7 +997,7 @@ elif st.session_state["app_mode"] == "host":
             )
 
             h_query = st.text_input(
-                "숙소명 또는 번호로 찾기",
+                "숙소명으로 찾기",
                 placeholder="숙소명을 입력하거나 아래 목록에서 선택해 주세요",
                 key="h_query",
             )
@@ -841,13 +1017,9 @@ elif st.session_state["app_mode"] == "host":
             h_options = filtered_h["listing_id"].tolist()
             h_label_map = {}
             for _, r in filtered_h.head(300).iterrows():
-                clean_n = strip_ids_from_text(str(r["name"] or "숙소명 미기재"))[:28]
-                comp_txt = (
-                    f"냉방불만 {r['cooling_equipment_complaint_pct']:.0f}%"
-                    if pd.notna(r["cooling_equipment_complaint_pct"])
-                    else "냉방언급 적음"
-                )
-                h_label_map[r["listing_id"]] = f"{clean_n} ({comp_txt})"
+                clean_n = strip_ids_from_text(str(r["name"] or "숙소명 미기재"))[:32]
+                dist_txt = str(r.get("district") or "").strip()
+                h_label_map[r["listing_id"]] = f"{clean_n} ({dist_txt})" if dist_txt else clean_n
 
             target_lid = st.selectbox(
                 "진단할 숙소 선택",
@@ -925,10 +1097,6 @@ elif st.session_state["app_mode"] == "host":
                 by=["better_observed_profile", "weak_target_score", "peer_positive_pct"],
                 ascending=[False, False, False],
             )
-
-        peer_change_key = f"peer_change_open_{s_target_lid}"
-        if peer_change_key not in st.session_state:
-            st.session_state[peer_change_key] = False
 
         col_me, col_peer = st.columns(2, gap="large")
 
@@ -1039,73 +1207,84 @@ elif st.session_state["app_mode"] == "host":
                             f'<span class="tag-soft">언급 없음</span></div>'
                         )
 
-                role_tag = (
-                    '<span class="tag-rose">동일 조건 우수 대응 숙소</span>'
+                role_text = (
+                    "동일 조건 우수 대응 숙소"
                     if selected_peer_row["better_observed_profile"]
-                    else '<span class="tag-soft">동일 조건 유사 참고 숙소</span>'
+                    else "동일 조건 유사 참고 숙소"
                 )
 
-                peer_card_html = (
-                    '<div class="soft-card-rose">'
-                    '<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;">'
-                    '<div>'
-                    f'{role_tag}'
-                    f'<div style="font-size:1.12rem;font-weight:700;margin:6px 0 8px 0;">{clean_peer_name}</div>'
-                    f'<div><span class="tag-rose">거리 {selected_peer_row["distance_km"]:.2f}km</span>'
-                    f'<span class="tag-soft">{p_price_txt}</span>'
-                    f'<span class="tag-soft">기온차 {selected_peer_row["temperature_gap_c"]:.1f}°C</span>'
-                    f'<span class="tag-soft">AC: {selected_peer_row["ac_status"]}</span></div>'
-                    '</div>'
-                    '<div class="score-pair">'
-                    '<div class="score-box-neutral">'
-                    '<div style="font-size:0.72rem;color:#6E6A66;font-weight:600;">누적 별점</div>'
-                    f'<div style="font-size:1.25rem;font-weight:700;">{p_star}</div>'
-                    '</div>'
-                    '<div class="score-box-rose">'
-                    '<div style="font-size:0.72rem;color:#B84359;font-weight:600;">여름 쾌적점수</div>'
-                    f'<div style="font-size:1.25rem;font-weight:700;color:#C9556B;">{p_overall:.1f}점</div>'
-                    '</div>'
-                    '</div>'
-                    '</div>'
-                    '<div style="font-size:0.84rem;font-weight:600;color:#B84359;margin:12px 0 8px 0;">비교 숙소 영역별 점수</div>'
-                    f'{"".join(peer_rows_html)}'
-                    '</div>'
-                )
-                st.markdown(peer_card_html, unsafe_allow_html=True)
+                # 오른쪽 상단 변경 버튼이 카드 상단 바와 나란히 놓이도록 구성
+                with st.container(border=True):
+                    top_badge_col, top_chg_col = st.columns([2.3, 1.1])
+                    with top_badge_col:
+                        st.markdown(f'<span class="tag-rose">{role_text}</span>', unsafe_allow_html=True)
+                    with top_chg_col:
+                        with st.popover("🔄 비교 숙소 변경", use_container_width=True):
+                            peer_lbls = {}
+                            for _, pr in peer_profiles.iterrows():
+                                p_nm = strip_ids_from_text(str(pr["name"] or "비교 숙소"))[:26]
+                                p_st = f"★{pr['review_scores_rating']:.2f}" if pd.notna(pr["review_scores_rating"]) else ""
+                                peer_lbls[pr["peer_listing_id"]] = f"{p_nm} ({p_st} · {pr['distance_km']:.2f}km)"
 
-                # 비교 숙소 카드 아래에서 숙소 선택/변경 가능
-                if st.button("다른 비교 숙소 선택하기", key=f"btn_chg_peer_{s_target_lid}"):
-                    st.session_state[peer_change_key] = not st.session_state[peer_change_key]
+                            new_peer = st.selectbox(
+                                "비교할 이웃 숙소 선택",
+                                options=peer_opts,
+                                index=peer_opts.index(st.session_state[peer_state_key]),
+                                format_func=lambda x: peer_lbls.get(x, x),
+                                key=f"sel_peer_box_{s_target_lid}",
+                            )
+                            if new_peer != st.session_state[peer_state_key]:
+                                st.session_state[peer_state_key] = new_peer
+                                st.rerun()
 
-                if st.session_state[peer_change_key]:
-                    peer_lbls = {}
-                    for _, pr in peer_profiles.iterrows():
-                        p_nm = strip_ids_from_text(str(pr["name"] or "비교 숙소"))[:24]
-                        p_st = f"★{pr['review_scores_rating']:.2f}" if pd.notna(pr["review_scores_rating"]) else ""
-                        peer_lbls[pr["peer_listing_id"]] = f"{p_nm} ({p_st} · {pr['distance_km']:.2f}km)"
-
-                    new_peer = st.selectbox(
-                        "비교할 이웃 숙소 고르기",
-                        options=peer_opts,
-                        index=peer_opts.index(st.session_state[peer_state_key]),
-                        format_func=lambda x: peer_lbls.get(x, x),
-                        key=f"sel_peer_box_{s_target_lid}",
+                    peer_inner_html = (
+                        '<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;margin-top:4px;">'
+                        '<div>'
+                        f'<div style="font-size:1.12rem;font-weight:700;margin:2px 0 8px 0;">{clean_peer_name}</div>'
+                        f'<div><span class="tag-rose">거리 {selected_peer_row["distance_km"]:.2f}km</span>'
+                        f'<span class="tag-soft">{p_price_txt}</span>'
+                        f'<span class="tag-soft">기온차 {selected_peer_row["temperature_gap_c"]:.1f}°C</span>'
+                        f'<span class="tag-soft">AC: {selected_peer_row["ac_status"]}</span></div>'
+                        '</div>'
+                        '<div class="score-pair">'
+                        '<div class="score-box-neutral">'
+                        '<div style="font-size:0.72rem;color:#6E6A66;font-weight:600;">누적 별점</div>'
+                        f'<div style="font-size:1.25rem;font-weight:700;">{p_star}</div>'
+                        '</div>'
+                        '<div class="score-box-rose">'
+                        '<div style="font-size:0.72rem;color:#B84359;font-weight:600;">여름 쾌적점수</div>'
+                        f'<div style="font-size:1.25rem;font-weight:700;color:#C9556B;">{p_overall:.1f}점</div>'
+                        '</div>'
+                        '</div>'
+                        '</div>'
+                        '<div style="font-size:0.84rem;font-weight:600;color:#B84359;margin:12px 0 8px 0;">비교 숙소 영역별 점수</div>'
+                        f'{"".join(peer_rows_html)}'
                     )
-                    if new_peer != st.session_state[peer_state_key]:
-                        st.session_state[peer_state_key] = new_peer
-                        st.rerun()
+                    st.markdown(peer_inner_html, unsafe_allow_html=True)
 
+        # 선물 모양 제안 박스 트리거 (중앙 집중형 카드)
         st.write("")
-        gen_clicked = st.button(
-            "맞춤형 개선안 3가지 생성하기",
-            type="primary",
-            use_container_width=True,
-            key="btn_gen_advice",
-        )
+        _, gift_col, _ = st.columns([1.1, 1.6, 1.1])
+        with gift_col:
+            st.markdown(
+                '<div class="gift-box-wrap">'
+                '<div style="font-size:2.1rem;line-height:1.1;margin-bottom:6px;">🎁</div>'
+                '<div style="font-size:0.96rem;font-weight:700;color:#2B2B2B;margin-bottom:4px;">'
+                '우리 숙소만을 위한 여름철 개선 제안서</div>'
+                '<div style="font-size:0.82rem;color:#6E6A66;">'
+                '실제 리뷰와 우수 이웃 숙소 사례를 바탕으로 3가지 실행 방안을 전해드립니다</div>'
+                '</div>',
+                unsafe_allow_html=True,
+            )
+            gen_clicked = st.button(
+                "🎁 맞춤형 개선안 3가지 생성하기",
+                type="primary",
+                use_container_width=True,
+                key="btn_gen_advice",
+            )
 
         peer_id_for_key = str(selected_peer_row["peer_listing_id"]) if selected_peer_row is not None else "none"
-        advice_cache_key = f"advice_{s_h_city}_{s_target_lid}_{peer_id_for_key}"
-        source_flag_key = advice_cache_key + "_source"
+        advice_cache_key = f"advice_v2_{s_h_city}_{s_target_lid}_{peer_id_for_key}"
 
         if gen_clicked:
             api_key = get_openrouter_key()
@@ -1115,60 +1294,49 @@ elif st.session_state["app_mode"] == "host":
 
             enriched_revs = fetch_enriched_reviews(s_h_city, tuple(involved_ids), evidence_df, FULL_LLM_PARQUET)
 
+            # 표에 표시할 핵심 리뷰 4~5건 선별
+            sample_revs = []
+            my_revs_sub = enriched_revs[enriched_revs["listing_id"] == s_target_lid].head(3)
+            for _, r in my_revs_sub.iterrows():
+                sample_revs.append(("내 숙소", fmt_ym(r.get("date")), strip_ids_from_text(str(r.get("comments", "")))))
+            if selected_peer_row is not None:
+                peer_revs_sub = enriched_revs[enriched_revs["listing_id"] == peer_id_for_key].head(2)
+                for _, r in peer_revs_sub.iterrows():
+                    sample_revs.append(("비교 숙소", fmt_ym(r.get("date")), strip_ids_from_text(str(r.get("comments", "")))))
+
             if not api_key:
-                my_neg = enriched_revs[
-                    (enriched_revs["listing_id"] == s_target_lid)
-                    & (enriched_revs["cooling_equipment_llm_polarity"].isin(["negative", "mixed"]))
+                ev_table = [
+                    {
+                        "구분": who,
+                        "시기": ym,
+                        "리뷰 원문": txt[:140] + ("..." if len(txt) > 140 else ""),
+                        "한국어 번역": "OpenRouter 키 연결 시 원문 전체가 자동 번역됩니다.",
+                    }
+                    for who, ym, txt in sample_revs
                 ]
-                peer_pos = (
-                    enriched_revs[
-                        (enriched_revs["listing_id"] == peer_id_for_key)
-                        & (
-                            (enriched_revs.get("cooling_equipment_llm_polarity") == "positive")
-                            | (enriched_revs.get("ventilation_shading_llm_polarity") == "positive")
-                            | (enriched_revs.get("host_heat_response_llm_polarity") == "positive")
-                        )
-                    ]
-                    if selected_peer_row is not None
-                    else pd.DataFrame()
-                )
-
-                ev_table = []
-                for _, r in my_neg.head(2).iterrows():
-                    ev_table.append(
-                        {
-                            "구분": "내 숙소 리뷰",
-                            "시기": str(r.get("date", "여름")),
-                            "주요 내용": strip_ids_from_text(str(r.get("comments", "")))[:110] + "...",
-                        }
-                    )
-                for _, r in peer_pos.head(2).iterrows():
-                    ev_table.append(
-                        {
-                            "구분": "참고 숙소 리뷰",
-                            "시기": str(r.get("date", "여름")),
-                            "주요 내용": strip_ids_from_text(str(r.get("comments", "")))[:110] + "...",
-                        }
-                    )
-
-                st.session_state[source_flag_key] = "fallback"
                 st.session_state[advice_cache_key] = {
-                    "evidence_rows": ev_table,
-                    "problem": (
-                        f"고온기 평균 체감기온이 약 {t_mean:.1f}°C인 환경에서 더위나 냉방과 관련된 손님 후기가 일부 확인되었습니다. "
-                        "건물 여건이나 설비 구조에 따라 한여름 낮과 밤의 체감이 달라질 수 있습니다."
+                    "intro": f"안녕하세요, 호스트님. **{clean_target_name}**의 여름철 리뷰와 주변 숙소 사례를 바탕으로 바로 적용해 보실 수 있는 개선 방안을 정리해 보았습니다.",
+                    "current_issues": (
+                        f"- **고온기 체감 더위 관리:** 평균 체감기온이 약 {t_mean:.1f}°C인 여름철에 실내 냉방이나 공기 순환과 관련된 손님 의견이 일부 확인되었습니다.\n"
+                        "- **낮과 밤의 온도 변화:** 한낮의 열기가 저녁까지 남을 경우 수면 쾌적도에 영향을 줄 수 있습니다."
                     ),
-                    "peer_note": (
-                        f"인근({selected_peer_row['distance_km']:.2f}km)의 비교 숙소는 여름철 쾌적 관련 긍정 언급이 비교적 안정적으로 나타납니다. "
-                        "실내 온도 관리와 안내 방식에서 참고할 만한 점이 있습니다."
+                    "peer_insights": (
+                        f"- **쾌적한 실내 순환과 안내:** 인근({selected_peer_row['distance_km']:.2f}km) 비교 숙소는 여름철 쾌적함에서 긍정적인 평가를 받고 있어, 입실 전 환기와 냉방 안내 방식을 참고하시면 좋을 것 같습니다."
                         if selected_peer_row is not None
-                        else "비교할 이웃 숙소 자료가 적어 내 숙소 중심으로 안내해 드립니다."
+                        else "- **사전 기대 조율:** 현재 숙소 여건에 맞춰 실제 냉방 환경과 활용 팁을 미리 안내하시면 손님 만족도를 높일 수 있습니다."
                     ),
-                    "actions": [
-                        "체크인 전 실내 환기와 차광을 미리 챙겨 두시면 좋을 것 같습니다. 낮에는 직사광선을 줄이고 입실 전 바람길을 만들어 두면 처음 들어오시는 손님의 체감 온도를 낮추는 데 도움이 됩니다.",
-                        "건물 특성상 에어컨 추가 설치가 어려운 경우라면 저소음 선풍기·서큘레이터와 암막 커튼을 갖추어 두시면 좋을 것 같습니다. 밤에 창문을 열기 어려운 환경일수록 바람 순환과 침구 통기성이 손님 만족에 큰 차이를 만들 수 있습니다.",
-                        "숙소 안내에 냉방 설비의 위치와 작동 범위를 미리 알기 쉽게 적어 두시면 좋을 것 같습니다. 실제 이용 가능한 기기와 예상 체감을 사전에 공유하면 기대 차이로 인한 부정적인 리뷰를 줄이는 데 도움이 될 것 같습니다.",
-                    ],
+                    "action_plans": (
+                        "**1. 체크인 전 실내 차광과 환기 미리 챙기기**\n"
+                        "- **관련 상황:** 낮 최고기온이 높아지는 한여름 오후 입실 시간대\n"
+                        "- **실행 방법:** 손님 도착 1~2시간 전 커튼이나 블라인드로 직사광선을 막고 실내 공기를 환기해 두시면 처음 들어오실 때의 답답함을 줄이는 데 도움이 될 것 같습니다.\n\n"
+                        "**2. 에어컨 증설 없이 가능한 저소음 서큘레이터·침구 보완**\n"
+                        "- **관련 상황:** 밤에도 열기가 식지 않거나 창문을 열기 어려운 야간 수면 시간\n"
+                        "- **실행 방법:** 건물 구조상 에어컨 추가 설치가 어렵다면 침실용 저소음 서큘레이터와 통기성 좋은 여름 침구를 비치해 두시면 쾌적한 수면을 돕는 데 좋을 것 같습니다.\n\n"
+                        "**3. 숙소 안내 문구에 냉방 설비와 이용 팁 명확히 적기**\n"
+                        "- **관련 상황:** 예약 전 숙소 정보를 확인하는 단계\n"
+                        "- **실행 방법:** 냉방 기기의 위치와 작동 범위를 숙소 설명에 솔직하고 알기 쉽게 안내해 두시면 기대 차이로 인한 아쉬운 후기를 줄이는 데 도움이 될 것 같습니다."
+                    ),
+                    "evidence_rows": ev_table,
                 }
             else:
                 with st.spinner("LLM 모델이 양쪽 숙소 리뷰 원문을 대조해 실시간 개선안 작성 중입니다."):
@@ -1176,23 +1344,23 @@ elif st.session_state["app_mode"] == "host":
                         c
                         for c in [
                             "listing_id", "date", "heat_load_type", "comments",
-                            "evidence_summary_ko", "summary_review_flag", "cross_field_review_flag",
                             "cooling_equipment_llm_polarity", "ventilation_shading_llm_polarity",
                             "information_consistency_llm_polarity", "host_heat_response_llm_polarity",
-                            "host_action_stage", "host_outcome",
                         ]
                         if c in enriched_revs.columns
                     ]
                     safe_target = t_row.drop(labels=["listing_id"], errors="ignore").dropna().to_dict()
                     safe_peer = (
-                        selected_peer_row.drop(labels=["listing_id", "target_listing_id", "peer_listing_id"], errors="ignore")
+                        selected_peer_row.drop(
+                            labels=["listing_id", "target_listing_id", "peer_listing_id"], errors="ignore"
+                        )
                         .dropna()
                         .to_dict()
                         if selected_peer_row is not None
                         else None
                     )
                     safe_revs = []
-                    for _, r in enriched_revs[ev_cols].head(20).iterrows():
+                    for _, r in enriched_revs[ev_cols].head(18).iterrows():
                         d_item = r.dropna().to_dict()
                         d_item.pop("listing_id", None)
                         if "comments" in d_item:
@@ -1204,8 +1372,9 @@ elif st.session_state["app_mode"] == "host":
                         "target_profile": safe_target,
                         "benchmark_peer": safe_peer,
                         "evidence_reviews": safe_revs,
+                        "reviews_to_translate": [x[2] for x in sample_revs],
                     }
-                    prompt_filled = host_prompt_template.replace(
+                    prompt_filled = HOST_JSON_PROMPT.replace(
                         "{benchmark_payload}", json.dumps(payload, ensure_ascii=False, default=str)
                     )
                     try:
@@ -1223,118 +1392,156 @@ elif st.session_state["app_mode"] == "host":
                             timeout=60,
                         )
                         resp.raise_for_status()
-                        raw_out = resp.json()["choices"][0]["message"]["content"]
-                        clean_out = strip_ids_from_text(raw_out)
+                        raw_out = resp.json()["choices"][0]["message"]["content"].strip()
 
-                        ev_table = []
-                        for _, r in enriched_revs.head(4).iterrows():
-                            who = "참고 숙소" if (selected_peer_row is not None and r["listing_id"] == peer_id_for_key) else "내 숙소"
-                            ev_table.append(
+                        parsed = None
+                        m_json = re.search(r"\{.*\}", raw_out, re.DOTALL)
+                        if m_json:
+                            try:
+                                parsed = json.loads(m_json.group(0))
+                            except Exception:
+                                parsed = None
+
+                        if isinstance(parsed, dict):
+                            tr_list = parsed.get("review_translations", [])
+                            ev_table = []
+                            for idx_r, (who, ym, orig_txt) in enumerate(sample_revs):
+                                ko_txt = (
+                                    strip_ids_from_text(str(tr_list[idx_r]))
+                                    if idx_r < len(tr_list) and tr_list[idx_r]
+                                    else ""
+                                )
+                                ev_table.append(
+                                    {
+                                        "구분": who,
+                                        "시기": ym,
+                                        "리뷰 원문": orig_txt[:140] + ("..." if len(orig_txt) > 140 else ""),
+                                        "한국어 번역": ko_txt if ko_txt else "(번역 생성 생략)",
+                                    }
+                                )
+
+                            st.session_state[advice_cache_key] = {
+                                "intro": strip_ids_from_text(str(parsed.get("intro", ""))),
+                                "current_issues": strip_ids_from_text(str(parsed.get("current_issues", ""))),
+                                "peer_insights": strip_ids_from_text(str(parsed.get("peer_insights", ""))),
+                                "action_plans": strip_ids_from_text(str(parsed.get("action_plans", ""))),
+                                "evidence_rows": ev_table,
+                            }
+                        else:
+                            clean_plain = strip_ids_from_text(raw_out)
+                            tr_fallback = translate_reviews_batch([x[2] for x in sample_revs], api_key)
+                            ev_table = [
                                 {
                                     "구분": who,
-                                    "시기": str(r.get("date", "여름")),
-                                    "리뷰 요약·발췌": strip_ids_from_text(str(r.get("comments", "")))[:115] + "...",
+                                    "시기": ym,
+                                    "리뷰 원문": orig_txt[:140] + ("..." if len(orig_txt) > 140 else ""),
+                                    "한국어 번역": tr_fallback[idx_r] if idx_r < len(tr_fallback) else "",
                                 }
-                            )
-
-                        st.session_state[source_flag_key] = "llm"
-                        st.session_state[advice_cache_key] = {
-                            "evidence_rows": ev_table,
-                            "llm_text": clean_out,
-                        }
+                                for idx_r, (who, ym, orig_txt) in enumerate(sample_revs)
+                            ]
+                            st.session_state[advice_cache_key] = {
+                                "intro": "",
+                                "current_issues": clean_plain,
+                                "peer_insights": "",
+                                "action_plans": "",
+                                "evidence_rows": ev_table,
+                            }
                     except Exception as e:
                         st.error(f"개선안 생성 중 문제가 발생했습니다: {e}")
 
+        # 통합된 호스트 폭염 대응 안내서 렌더링 (글 + 기사 삽입형 그래프 + 번역 리뷰 표)
         if advice_cache_key in st.session_state:
             st.markdown("---")
-            st.markdown("### 호스트 폭염 대응 안내서")
+            adv = st.session_state[advice_cache_key]
 
-            rep_main, rep_side = st.columns([2.2, 1], gap="large")
+            with st.container(border=True):
+                st.markdown("## 📋 호스트 폭염 대응 안내서")
+                if adv.get("intro"):
+                    st.markdown(f"<p style='font-size:1.03rem; line-height:1.7; color:#3A3632;'>{adv['intro']}</p>", unsafe_allow_html=True)
 
-            with rep_side:
-                st.markdown("**영역별 점수 비교**")
-                comp_rows = []
-                for d_key, (_, short_lbl) in DOMAIN_META.items():
-                    if pd.notna(t_row[f"score_{d_key}"]):
-                        comp_rows.append({"영역": short_lbl, "구분": "내 숙소", "점수": float(t_row[f"score_{d_key}"])})
-                    if selected_peer_row is not None and pd.notna(selected_peer_row[f"score_{d_key}"]):
-                        comp_rows.append({"영역": short_lbl, "구분": "비교 숙소", "점수": float(selected_peer_row[f"score_{d_key}"])})
-                if comp_rows:
-                    fig_mini = px.bar(
-                        pd.DataFrame(comp_rows),
-                        x="영역",
-                        y="점수",
-                        color="구분",
-                        barmode="group",
-                        text_auto=".0f",
-                        color_discrete_map={"내 숙소": "#B8B2AC", "비교 숙소": "#DF6A80"},
-                        height=250,
-                    )
-                    fig_mini.update_layout(
-                        margin=dict(l=6, r=6, t=12, b=6),
-                        yaxis_range=[0, 108],
-                        legend_title_text="",
-                        plot_bgcolor="#FFFFFF",
-                        paper_bgcolor="#FFFFFF",
-                    )
-                    st.plotly_chart(fig_mini, use_container_width=True)
+                # 상단 본문 + 기사 내 삽입 그래프 레이아웃
+                art_left, art_right = st.columns([1.65, 1.05], gap="large")
 
-            with rep_main:
-                adv = st.session_state[advice_cache_key]
-                if st.session_state.get(source_flag_key) == "llm":
-                    st.markdown(
-                        f'<div class="guide-section">'
-                        f'<div style="font-size:0.95rem;font-weight:700;color:#2B2B2B;margin-bottom:8px;">맞춤형 개선 안내</div>'
-                        f'<div style="font-size:0.92rem;line-height:1.7;color:#3A3632;white-space:pre-line;">{adv["llm_text"]}</div>'
-                        f'</div>',
-                        unsafe_allow_html=True,
-                    )
-                else:
-                    st.markdown(
-                        f'<div class="guide-section">'
-                        f'<div style="font-size:0.95rem;font-weight:700;color:#2B2B2B;margin-bottom:6px;">현재 상황 살펴보기</div>'
-                        f'<div style="font-size:0.92rem;line-height:1.68;color:#3A3632;">{adv["problem"]}</div>'
-                        f'</div>',
-                        unsafe_allow_html=True,
-                    )
-                    st.markdown(
-                        f'<div class="guide-ref-box">'
-                        f'<div style="font-size:0.95rem;font-weight:700;color:#B84359;margin-bottom:6px;">유사 숙소에서 참고할 점</div>'
-                        f'<div style="font-size:0.92rem;line-height:1.68;color:#3A3632;">{adv["peer_note"]}</div>'
-                        f'</div>',
-                        unsafe_allow_html=True,
-                    )
-                    act_items = "".join(
-                        [f'<li style="margin-bottom:8px;">{item}</li>' for item in adv["actions"]]
-                    )
-                    st.markdown(
-                        f'<div class="guide-tip-box">'
-                        f'<div style="font-size:0.95rem;font-weight:700;color:#3A6B5C;margin-bottom:8px;">현실적인 개선 제안 3가지</div>'
-                        f'<ul style="margin:0;padding-left:18px;font-size:0.92rem;line-height:1.68;color:#3A3632;">{act_items}</ul>'
-                        f'</div>',
-                        unsafe_allow_html=True,
-                    )
+                with art_left:
+                    if adv.get("current_issues"):
+                        st.markdown("#### 🔍 1. 현재 문제와 근거")
+                        st.markdown(adv["current_issues"])
+
+                    if adv.get("peer_insights"):
+                        st.markdown("")
+                        st.markdown("#### ✨ 2. 유사 숙소에서 참고할 점")
+                        with st.container(border=True):
+                            st.markdown(adv["peer_insights"])
+
+                with art_right:
+                    with st.container(border=True):
+                        st.markdown("**📊 영역별 점수 비교**")
+                        comp_rows = []
+                        for d_key, (_, short_lbl) in DOMAIN_META.items():
+                            if pd.notna(t_row[f"score_{d_key}"]):
+                                comp_rows.append({"영역": short_lbl, "구분": "내 숙소", "점수": float(t_row[f"score_{d_key}"])})
+                            if selected_peer_row is not None and pd.notna(selected_peer_row[f"score_{d_key}"]):
+                                comp_rows.append({"영역": short_lbl, "구분": "비교 숙소", "점수": float(selected_peer_row[f"score_{d_key}"])})
+                        if comp_rows:
+                            fig_mini = px.bar(
+                                pd.DataFrame(comp_rows),
+                                x="영역",
+                                y="점수",
+                                color="구분",
+                                barmode="group",
+                                text_auto=".0f",
+                                color_discrete_map={"내 숙소": "#B8B2AC", "비교 숙소": "#DF6A80"},
+                                height=265,
+                            )
+                            fig_mini.update_layout(
+                                margin=dict(l=6, r=6, t=10, b=6),
+                                yaxis_range=[0, 110],
+                                legend_title_text="",
+                                plot_bgcolor="#FFFFFF",
+                                paper_bgcolor="#FFFFFF",
+                            )
+                            st.plotly_chart(fig_mini, use_container_width=True)
+
+                if adv.get("action_plans"):
+                    st.markdown("---")
+                    st.markdown("#### 💡 3. 현실적인 우선 개선안 3가지")
+                    st.markdown(adv["action_plans"])
 
                 if adv.get("evidence_rows"):
-                    st.markdown("**참고한 리뷰 요약 표**")
+                    st.markdown("---")
+                    st.markdown("#### 📝 4. 참고한 게스트 리뷰 원문 및 한국어 번역")
                     st.dataframe(pd.DataFrame(adv["evidence_rows"]), use_container_width=True, hide_index=True)
 
 # =========================================================
-# 7. [연구 인사이트] RQ1 ~ RQ3 요약
+# 7. [연구 인사이트] 대형 네모 탭 & 연구 질문·결과 요약
 # =========================================================
 elif st.session_state["app_mode"] == "research":
-    st.markdown("### 연구 인사이트 · 여름철 쾌적 분석 요약")
+    st.markdown("### 📊 연구 인사이트 · 여름철 쾌적 분석 요약")
     k1, k2, k3 = st.columns(3)
     k1.metric("여름철 분석 리뷰", "1,110,581건", "파리·포르투 여름 시즌")
     k2.metric("세부 판정 리뷰", "134,798건", "4개 영역·5개 요인")
     k3.metric("비교 매칭 숙소", "2,058곳", "파리 1,562곳 · 포르투 496곳")
 
-    rq_tab = st.radio(
-        "주제 선택",
-        ["기온 상승과 불편 추이", "주요 불편 요인 및 별점 차이", "동일 조건 숙소 비교"],
-        horizontal=True,
+    st.write("")
+    tab1, tab2, tab3 = st.tabs(
+        [
+            "📌 RQ1 · 기온 상승과 불편 추이",
+            "📌 RQ2 · 주요 불편 요인 및 별점·AC 착시",
+            "📌 RQ3 · 동일 조건 우수 숙소 벤치마킹",
+        ]
     )
-    if rq_tab == "기온 상승과 불편 추이":
+
+    with tab1:
+        st.markdown(
+            '<div class="rq-summary-box">'
+            '<div style="font-size:0.98rem;font-weight:700;color:#B84359;margin-bottom:6px;">'
+            '연구 질문 (RQ1): 여름철 체감기온 상승과 열대야는 게스트의 냉방·더위 불편을 얼마나 급격히 높일까?</div>'
+            '<div style="font-size:0.92rem;line-height:1.65;color:#3A3632;">'
+            '• <strong>분석 결과:</strong> 파리·포르투 1,110,581건의 여름 리뷰를 기상 데이터와 결합한 결과, 직전 7일 체감최고기온이 <strong>28°C에서 32°C</strong>를 넘어설 때 '
+            '불만 검출률이 가파르게 상승했으며, 특히 밤 최저기온이 식지 않는 <strong>열대야가 동반될 때</strong> 불편 비율이 가장 높게 나타났습니다.</div>'
+            '</div>',
+            unsafe_allow_html=True,
+        )
         c1, c2 = st.columns(2)
         if (FIGURES_DIR / "02_rq1_all_summer.png").exists():
             c1.image(str(FIGURES_DIR / "02_rq1_all_summer.png"), use_container_width=True)
@@ -1342,7 +1549,19 @@ elif st.session_state["app_mode"] == "research":
             c2.image(str(FIGURES_DIR / "04_rq1_temperature_curves.png"), use_container_width=True)
         if (TABLES_DIR / "rq1_adjusted_contrasts.csv").exists():
             st.dataframe(pd.read_csv(TABLES_DIR / "rq1_adjusted_contrasts.csv"), use_container_width=True, hide_index=True)
-    elif rq_tab == "주요 불편 요인 및 별점 차이":
+
+    with tab2:
+        st.markdown(
+            '<div class="rq-summary-box">'
+            '<div style="font-size:0.98rem;font-weight:700;color:#B84359;margin-bottom:6px;">'
+            '연구 질문 (RQ2): 여름철 더위 불편은 어떤 구체적 요인에서 발생하며, 기존 별점·AC 표기와 얼마나 다를까?</div>'
+            '<div style="font-size:0.92rem;line-height:1.65;color:#3A3632;">'
+            '• <strong>분석 결과:</strong> 134,798건 정밀 판정 결과, 단순 설비 부족뿐 아니라 <strong>창문 개방 시 야간 소음·보안 문제(S3)</strong>와 '
+            '<strong>사전 안내 불일치(S4)</strong>가 주요 원인으로 확인되었습니다. 또한 누적 별점 4.8점 이상이거나 AC가 표기된 숙소에서도 한여름 체감 불편이 다수 발생해 '
+            '기존 별점만으로는 여름 쾌적도를 판별하기 어렵다는 점을 입증했습니다.</div>'
+            '</div>',
+            unsafe_allow_html=True,
+        )
         c1, c2 = st.columns(2)
         if (FIGURES_DIR / "06_rq2_barriers_by_weather.png").exists():
             c1.image(str(FIGURES_DIR / "06_rq2_barriers_by_weather.png"), use_container_width=True)
@@ -1350,7 +1569,18 @@ elif st.session_state["app_mode"] == "research":
             c2.image(str(FIGURES_DIR / "08_rq2_rating_ac_comparison.png"), use_container_width=True)
         if (TABLES_DIR / "rq2_barriers_by_heat_load_type.csv").exists():
             st.dataframe(pd.read_csv(TABLES_DIR / "rq2_barriers_by_heat_load_type.csv"), use_container_width=True, hide_index=True)
-    else:
+
+    with tab3:
+        st.markdown(
+            '<div class="rq-summary-box">'
+            '<div style="font-size:0.98rem;font-weight:700;color:#B84359;margin-bottom:6px;">'
+            '연구 질문 (RQ3): 동일한 입지·가격·기상 조건에서도 더위에 잘 대응하는 숙소는 무엇이 다르며, 실질적 개선안을 도출할 수 있을까?</div>'
+            '<div style="font-size:0.92rem;line-height:1.65;color:#3A3632;">'
+            '• <strong>분석 결과:</strong> 반경 2km 이내·유사 가격대·동일 기온 조건을 맞춘 2,058개 매칭 숙소를 비교한 결과, 우수 대응 숙소는 '
+            '<strong>선제적 환기·차광 관리, 보조 냉방 비치, 투명한 사전 안내</strong>에서 뚜렷한 긍정 리뷰 근거를 보유하고 있었으며, 이를 통해 호스트별 맞춤형 실행안을 도출했습니다.</div>'
+            '</div>',
+            unsafe_allow_html=True,
+        )
         c1, c2 = st.columns([1.2, 1])
         if (FIGURES_DIR / "09_rq3_evidence_and_positive_experience.png").exists():
             c1.image(str(FIGURES_DIR / "09_rq3_evidence_and_positive_experience.png"), use_container_width=True)
