@@ -105,7 +105,7 @@ st.markdown(
         box-shadow: 0 2px 10px rgba(43, 43, 43, 0.03);
     }
 
-    /* 호스트 모드 좌우 50:50 반반 큰 네모 카드 크기·하단선 완전 통일 */
+    /* 호스트 모드 좌우 50:50 반반 큰 네모 카드 크기·하단선 완전 통일 (전체화면/분할화면 공통) */
     div[data-testid="stHorizontalBlock"]:has(.host-card-marker-left) {
         align-items: stretch !important;
     }
@@ -119,15 +119,20 @@ st.markdown(
     div[data-testid="stColumn"]:has(.host-card-marker-left) > div,
     div[data-testid="column"]:has(.host-card-marker-left) > div,
     div[data-testid="stColumn"]:has(.host-card-marker-right) > div,
-    div[data-testid="column"]:has(.host-card-marker-right) > div {
-        flex: 1 !important;
+    div[data-testid="column"]:has(.host-card-marker-right) > div,
+    div[data-testid="stColumn"]:has(.host-card-marker-left) > div > div[data-testid="stVerticalBlock"],
+    div[data-testid="column"]:has(.host-card-marker-left) > div > div[data-testid="stVerticalBlock"],
+    div[data-testid="stColumn"]:has(.host-card-marker-right) > div > div[data-testid="stVerticalBlock"],
+    div[data-testid="column"]:has(.host-card-marker-right) > div > div[data-testid="stVerticalBlock"] {
+        flex: 1 1 auto !important;
         display: flex !important;
         flex-direction: column !important;
+        height: 100% !important;
     }
     div[data-testid="stVerticalBlockBorderWrapper"]:has(.host-card-marker-left) {
-        flex: 1 !important;
+        flex: 1 1 auto !important;
         height: 100% !important;
-        min-height: 445px !important;
+        min-height: 495px !important;
         background-color: #FFFFFF !important;
         border: 1.5px solid #E6E0DA !important;
         border-radius: 16px !important;
@@ -135,9 +140,9 @@ st.markdown(
         box-shadow: 0 2px 10px rgba(43, 43, 43, 0.03) !important;
     }
     div[data-testid="stVerticalBlockBorderWrapper"]:has(.host-card-marker-right) {
-        flex: 1 !important;
+        flex: 1 1 auto !important;
         height: 100% !important;
-        min-height: 445px !important;
+        min-height: 495px !important;
         background-color: #FFF9FA !important;
         border: 1.5px solid #F0C6CF !important;
         border-radius: 16px !important;
@@ -157,7 +162,7 @@ st.markdown(
         border: 1px solid #E5E1DC;
         border-radius: 12px;
         padding: 8px 13px;
-        min-width: 98px;
+        min-width: 96px;
     }
     .score-box-rose {
         text-align: center;
@@ -165,7 +170,7 @@ st.markdown(
         border: 1px solid #F2C8D0;
         border-radius: 12px;
         padding: 8px 13px;
-        min-width: 112px;
+        min-width: 110px;
     }
 
     /* 기온 주의 안내 배너 */
@@ -1218,7 +1223,6 @@ elif st.session_state["app_mode"] == "host":
 
         with col_me:
             with st.container(border=True):
-                # 오른쪽 카드 상단 선택바(높이 44px)와 상단 줄 높이를 동일하게 맞춤
                 st.markdown(
                     '<span class="host-card-marker-left" style="display:none;"></span>'
                     '<div style="height:44px;display:flex;align-items:center;margin-bottom:6px;">'
@@ -1253,7 +1257,7 @@ elif st.session_state["app_mode"] == "host":
                         )
 
                 me_body_html = (
-                    '<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;min-height:94px;">'
+                    '<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;min-height:106px;">'
                     '<div style="flex:1;min-width:170px;">'
                     f'<div style="font-size:1.15rem;font-weight:700;margin:2px 0 8px 0;">{clean_target_name}</div>'
                     f'<div><span class="tag-soft">{t_row["district"]}</span>'
@@ -1298,7 +1302,7 @@ elif st.session_state["app_mode"] == "host":
 
                     peer_lbls = {}
                     for _, pr in peer_profiles.iterrows():
-                        p_nm = strip_ids_from_text(str(pr["name"] or "비교 숙소"))[:20]
+                        p_nm = strip_ids_from_text(str(pr["name"] or "비교 숙소"))[:14]
                         p_st = f"★{pr['review_scores_rating']:.2f}" if pd.notna(pr["review_scores_rating"]) else ""
                         peer_lbls[pr["peer_listing_id"]] = f"🔄 {p_nm} ({p_st} · {pr['distance_km']:.2f}km)"
 
@@ -1315,7 +1319,6 @@ elif st.session_state["app_mode"] == "host":
                     top_lbl_c, top_sel_c = st.columns([1.05, 1.55])
                     with top_lbl_c:
                         st.markdown(
-                            '<span class="host-card-marker-right" style="display:none;"></span>'
                             f'<div style="height:44px;display:flex;align-items:center;">'
                             f'<span class="tag-rose">{role_text}</span>'
                             f'</div>',
@@ -1367,7 +1370,8 @@ elif st.session_state["app_mode"] == "host":
                             )
 
                     peer_body_html = (
-                        '<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;min-height:94px;">'
+                        '<span class="host-card-marker-right" style="display:none;"></span>'
+                        '<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;min-height:106px;">'
                         '<div style="flex:1;min-width:170px;">'
                         f'<div style="font-size:1.15rem;font-weight:700;margin:2px 0 8px 0;">{clean_peer_name}</div>'
                         f'<div><span class="tag-rose">거리 {selected_peer_row["distance_km"]:.2f}km</span>'
